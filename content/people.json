@@ -1,0 +1,163 @@
+{
+ "members": [
+  {
+   "id": "sanchari-chakraborty",
+   "name": "Sanchari Chakraborty",
+   "role": "PhD scholar",
+   "since": 2022,
+   "work": "The matrix left behind after a heart attack",
+   "area": "fibrosis",
+   "from": "BSc and MSc in Zoology, University of Calcutta",
+   "author": "Chakraborty S"
+  },
+  {
+   "id": "shubham-saha",
+   "name": "Shubham Saha",
+   "role": "PhD scholar",
+   "since": 2021,
+   "work": "Plasma proteomics of dilated cardiomyopathy",
+   "area": "biomarkers",
+   "from": "BSc in Zoology, University of Calcutta. MSc in Human Genetics, Central University of Punjab",
+   "author": "Saha S"
+  },
+  {
+   "id": "antara-roy",
+   "name": "Antara Roy",
+   "role": "PhD scholar",
+   "since": 2022,
+   "work": "The mechanisms behind cardiac fibrosis",
+   "area": "fibrosis",
+   "from": "BSc and MSc in Physiology, University of Calcutta",
+   "author": "Roy A",
+   "likes": "new places, music, photography, yoga and dance"
+  },
+  {
+   "id": "abhi-dutta",
+   "name": "Abhi Dutta",
+   "role": "PhD scholar",
+   "since": 2022,
+   "work": "The biology of cardiorenal syndrome",
+   "area": "biomarkers",
+   "from": "BSc and MSc in Zoology, University of Calcutta",
+   "author": "Dutta A"
+  },
+  {
+   "id": "swapnila-pramanik",
+   "name": "Swapnila Pramanik",
+   "role": "PhD scholar",
+   "since": 2023,
+   "work": "Collagen prolyl hydroxylation in cardiovascular disease",
+   "area": "ptm",
+   "from": "BSc, University of Calcutta. MSc in Applied Microbiology, Banaras Hindu University",
+   "joint": "Joint with Dr. Dilip Kumar, Ashoka University"
+  },
+  {
+   "id": "yanjan-sharma",
+   "name": "Yanjan Sharma",
+   "role": "PhD scholar",
+   "since": 2024,
+   "work": "The pathways that drive cardiac hypertrophy",
+   "area": "fibrosis",
+   "from": "BSc in Life Sciences, Government College Karsog. MSc in Zoology, Himachal Pradesh University",
+   "likes": "music, nature and wildlife photography"
+  },
+  {
+   "id": "manisha-joshi",
+   "name": "Manisha Joshi",
+   "role": "MTech-PhD scholar",
+   "since": 2024,
+   "work": "Quantum mechanics of collagen stability",
+   "area": "structure",
+   "from": "MSc in Microbiology, G. B. Pant University",
+   "joint": "Joint with Dr. Bhaskar Mondal",
+   "likes": "novels and dance"
+  },
+  {
+   "id": "diksha",
+   "name": "Diksha",
+   "role": "MTech-PhD scholar",
+   "since": 2024,
+   "work": "Sex differences in myocardial fibrosis",
+   "area": "fibrosis",
+   "from": "BSc in Zoology, Himachal Pradesh University. MSc in Zoology, Punjabi University",
+   "likes": "new places, and stories from old people"
+  },
+  {
+   "id": "zeba-khan",
+   "name": "Zeba Khan",
+   "role": "PhD scholar",
+   "since": 2026,
+   "work": "The structure of lysyl oxidase, which crosslinks collagen",
+   "area": "structure",
+   "from": "BSc in Biosciences, Jamia Millia Islamia. MSc in Biomedical Sciences, University of Delhi",
+   "joint": "Joint with Dr. Dilip Tiwari, Ashoka University",
+   "likes": "painting and dance"
+  },
+  {
+   "id": "sumit-kumar-chaudhary",
+   "name": "Sumit Kumar Chaudhary",
+   "role": "PhD scholar",
+   "since": 2026,
+   "work": "Fibrosis in heart failure with preserved ejection fraction",
+   "area": "fibrosis",
+   "from": "Bachelor's in Medical Laboratory Technology. MSc in Molecular and Human Genetics, Banaras Hindu University",
+   "likes": "sketching and travel"
+  },
+  {
+   "id": "uthamkumar-m",
+   "name": "Uthamkumar M",
+   "role": "Dual-degree student",
+   "since": 2024,
+   "work": "When and where collagen genes switch on in heart failure",
+   "area": "fibrosis",
+   "from": "Bioengineering, IIT Mandi",
+   "likes": "digital art and new technology"
+  },
+  {
+   "id": "deepak-kumar",
+   "name": "Deepak Kumar",
+   "role": "Lab manager",
+   "since": null,
+   "work": "Keeps the lab running and supports animal research",
+   "likes": "photography and travel"
+  }
+ ],
+ "alumni": [
+  {
+   "id": "ashutosh-joshi",
+   "name": "Dr. Ashutosh Joshi",
+   "was": "MTech and PhD, joint with Dr. Bhaskar Mondal",
+   "now": "Finishing papers with the lab",
+   "area": "structure",
+   "author": "Joshi A"
+  },
+  {
+   "id": "ayush-nigam",
+   "name": "Ayush Nigam",
+   "was": "BTech-MTech, Bioengineering",
+   "now": "PhD at the International Max Planck Research School, Tübingen",
+   "area": "ptm",
+   "author": "Nigam A"
+  },
+  {
+   "name": "Shriya Srivastava",
+   "was": "2020 to 2021",
+   "now": "PhD student, Weizmann Institute of Science"
+  },
+  {
+   "name": "Hiya Jain",
+   "was": "BTech, Bioengineering, 2023 to 2024",
+   "now": "IIM Ahmedabad"
+  },
+  {
+   "name": "Nagendra Patel",
+   "was": "MTech, Biotechnology, 2023 to 2024",
+   "now": ""
+  },
+  {
+   "name": "Anik Biswas",
+   "was": "2020 to 2021",
+   "now": ""
+  }
+ ]
+}

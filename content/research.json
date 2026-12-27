@@ -1,0 +1,295 @@
+{
+ "intro": "Four questions about one protein and one organ, from a patient's blood down to a single bond. Each comes with what we have found so far and the papers behind it.",
+ "areas": [
+  {
+   "id": "fibrosis",
+   "name": "Cardiac fibrosis and repair",
+   "question": "Why does one heart scar while another heals?",
+   "short": "How collagen is made, laid down and crosslinked after a heart injury.",
+   "body": [
+    "Collagen fills the gap when heart muscle dies, and it stops the wall from rupturing. The same collagen then makes the heart stiff, and stiffness leads to heart failure.",
+    "We follow collagen through the weeks after injury in mice, whose hearts scar, and in zebrafish data, where the heart grows back. Comparing the two shows where repair and scarring part ways."
+   ],
+   "findings": [
+    {
+     "text": "In injured mouse hearts, collagen climbs steeply and then holds steady as a stable scar. In zebrafish it breaks down early and returns toward its starting level.",
+     "n": 61
+    },
+    {
+     "text": "Free image software can measure scar tissue in stained heart sections. It agrees moderately to strongly with expert raters, and reads slightly high.",
+     "n": 62
+    },
+    {
+     "text": "Review: the proteases that switch on collagen's crosslinking enzymes, and why they matter in fibrosis.",
+     "n": 56
+    }
+   ],
+   "methods": [
+    "Mouse models of heart injury",
+    "Histology and image analysis",
+    "Matrix proteomics",
+    "Mathematical modelling"
+   ],
+   "papers": [
+    61,
+    62,
+    56,
+    51,
+    48,
+    36
+   ],
+   "duo": {
+    "title": "One heart scars. Another heals.",
+    "text": "After an injury, collagen in a mouse heart climbs and stays. In a zebrafish it breaks down early and returns toward its starting level.",
+    "n": 61,
+    "left": {
+     "pic": "art/a-mice",
+     "alt": "Etching of two field mice",
+     "label": "Mouse",
+     "note": "The scar stays"
+    },
+    "right": {
+     "pic": "art/a-danio",
+     "alt": "A zebrafish, gold with blue stripes",
+     "label": "Zebrafish",
+     "note": "The heart heals"
+    }
+   },
+   "figures": [
+    {
+     "id": "days",
+     "title": "Thirty days, from muscle to scar",
+     "text": "Heart tissue from injured mice, stained so that muscle shows red and collagen blue. At the start there is hardly any blue. By day 30, close to a tenth of the area is collagen.",
+     "n": 61,
+     "fig": "Fig. 1D and E",
+     "lic": "by-nc",
+     "pic": "fig/thirty-days",
+     "alt": "Five stained sections of mouse heart, from day 0 to day 30 after injury, with blue collagen spreading through red muscle, and a chart of the collagen area"
+    },
+    {
+     "id": "scars",
+     "title": "Two ways a heart scars",
+     "text": "After a heart attack, dead muscle is replaced by scar (centre). Under high pressure, muscle cells grow and collagen builds up between them (right). Each column runs from the whole heart down to the matrix.",
+     "n": 51,
+     "fig": "Fig. 1",
+     "lic": "by-nc-nd",
+     "pic": "fig/two-scars",
+     "alt": "Diagram of a healthy heart, a heart after an attack and a heart under pressure overload, each shown from organ to cell to matrix"
+    }
+   ]
+  },
+  {
+   "id": "ptm",
+   "name": "Collagen modification mapping",
+   "question": "Which sites on collagen change, and by how much?",
+   "short": "Finding every hydroxyl group and sugar that enzymes add to collagen.",
+   "body": [
+    "Enzymes add hydroxyl groups and sugars to collagen at exact positions. These marks affect how collagen folds, crosslinks and meets cells, but they make its peptides hard to read.",
+    "We built our own mass spectrometry workflow to locate these sites and measure how often they are modified, then used it across hearts, arteries, glands and species."
+   ],
+   "findings": [
+    {
+     "text": "The first site-by-site map of collagen modifications in the zebrafish heart: 36 collagen chains, 19 of them reported for the first time.",
+     "n": 35
+    },
+    {
+     "text": "In the human adrenal gland, the outer and inner layers carry the same kinds of collagen mark. How often some sites are marked seems to vary between them.",
+     "n": 57
+    },
+    {
+     "text": "Near-identical collagen peptides often leave the chromatography column together, so some sites cannot be told apart with current methods.",
+     "n": 59
+    }
+   ],
+   "methods": [
+    "High-resolution LC-MS/MS",
+    "PTM-aware database searching",
+    "Site occupancy measurement",
+    "Reanalysis of public datasets"
+   ],
+   "papers": [
+    35,
+    57,
+    59,
+    58,
+    46,
+    37
+   ],
+   "figures": [
+    {
+     "id": "made",
+     "title": "How a cell builds collagen",
+     "text": "Enzymes mark each chain, three chains wind into a helix, and the helix leaves the cell. Outside, its ends are cut away and crosslinks tie the helices together. At the lower right is the tangled matrix of a scar.",
+     "n": 51,
+     "fig": "Fig. 3",
+     "lic": "by-nc-nd",
+     "pic": "fig/collagen-made",
+     "alt": "Diagram of collagen being made inside a cell, leaving it, and being crosslinked outside into a healthy or a fibrotic matrix"
+    },
+    {
+     "id": "sugars",
+     "title": "Three steps, three marks on one lysine",
+     "text": "Enzymes add a hydroxyl group to lysine, then one sugar, then a second. We find which of these forms sites carry in real tissue and, where we can, how often.",
+     "n": 60,
+     "fig": "Fig. 1C",
+     "pic": "fig/lysine-steps",
+     "alt": "Chemical scheme: lysine gains a hydroxyl group, then one sugar, then a second sugar, with the enzyme for each step"
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "name": "Collagen structure and chemistry",
+   "question": "What holds the triple helix together?",
+   "short": "Quantum chemistry of the helix, and of the enzymes that modify it.",
+   "body": [
+    "Collagen is three strands wound into one rope. A single added oxygen on proline does much to keep that rope stable.",
+    "With Dr. Bhaskar Mondal's group, we use quantum chemistry to explain why, and compare the enzymes that place these marks."
+   ],
+   "findings": [
+    {
+     "text": "Adding a hydroxyl group to proline tilts its ring into the shape the helix prefers, and strengthens the weak electronic contacts that steady the strand.",
+     "n": 50
+    },
+    {
+     "text": "A side-by-side look at the three lysyl hydroxylases and the enzymes that add collagen's sugars, down to their active sites.",
+     "n": 60
+    },
+    {
+     "text": "Review: how one modification, 4-hydroxyproline, underpins the whole triple helix.",
+     "n": 55
+    }
+   ],
+   "methods": [
+    "Density functional theory",
+    "Structural comparison of enzymes",
+    "Molecular modelling"
+   ],
+   "papers": [
+    50,
+    60,
+    55,
+    52
+   ],
+   "figures": [
+    {
+     "id": "enzymes",
+     "title": "Four proteins lock into one machine",
+     "text": "Two copies of LH3 and two of GLT25D1 join into one complex. Together they add the hydroxyl group and both sugars to collagen's lysines. The box shows where they meet. Structure: PDB 8ZGE.",
+     "n": 60,
+     "fig": "Fig. 3",
+     "pic": "fig/enzyme-complex",
+     "alt": "Molecular surface of the LH3 and GLT25D1 complex, four proteins joined together, with a close-up of the residues where they meet"
+    },
+    {
+     "id": "helices",
+     "title": "One added oxygen, a steadier helix",
+     "text": "Below, a model collagen helix with plain proline. Above, the same helix built with 4-hydroxyproline, the form the body's enzymes make. It withstands more heat.",
+     "n": 55,
+     "fig": "Fig. 1C",
+     "pic": "fig/two-helices",
+     "alt": "Two collagen helices, one with proline and one with 4-hydroxyproline, which is more stable to heat, and the reaction between them"
+    }
+   ]
+  },
+  {
+   "id": "biomarkers",
+   "name": "Biomarkers of heart failure",
+   "question": "What in the blood gives a failing heart away?",
+   "short": "Proteins and lipids in patient plasma that mark specific heart diseases.",
+   "body": [
+    "Today's tests are not specific enough for dilated cardiomyopathy or cardiorenal syndrome.",
+    "Working with clinicians and Indian patient cohorts, we measure proteins and lipids in plasma and test which ones set these patients apart."
+   ],
+   "findings": [
+    {
+     "text": "In a study of 360 people, eight lipids and two proteins, beta-2-microglobulin and tetranectin, together separated dilated cardiomyopathy from controls with an AUC of 0.99. The standard marker, NT-proBNP, reached 0.96.",
+     "n": 54
+    },
+    {
+     "text": "In an Indian cohort, acute cardiorenal syndrome stood out as a condition of its own, distinct from heart failure or kidney injury alone.",
+     "n": 53
+    },
+    {
+     "text": "Protein signatures in blood that point to infection in people with acutely worsening cirrhosis, tested across 391 patients.",
+     "n": 49
+    }
+   ],
+   "methods": [
+    "Plasma proteomics and lipidomics",
+    "Machine learning",
+    "ELISA validation",
+    "Patient cohorts"
+   ],
+   "papers": [
+    54,
+    53,
+    49,
+    41,
+    38,
+    34
+   ],
+   "figures": [
+    {
+     "id": "study",
+     "title": "From a blood sample to ten markers",
+     "text": "We took blood from 188 people with dilated cardiomyopathy and 172 without it, and measured the proteins and lipids in it. Machine learning picked out the ones that differ most, and the top proteins were tested again in a second group.",
+     "n": 54,
+     "fig": "Fig. 1",
+     "pic": "fig/blood-study",
+     "alt": "Diagram of the study: blood samples, protein and lipid measurements, machine learning and validation in a second group"
+    },
+    {
+     "id": "kidney",
+     "title": "When the heart fails, the kidney can follow",
+     "text": "In acute cardiorenal syndrome a weak heart starves the kidney of blood, and the injured kidney sends back signals that harm the heart. Each organ gives off its own markers.",
+     "n": 53,
+     "fig": "Fig. 1",
+     "pic": "fig/heart-kidney",
+     "alt": "Diagram of the heart and the kidney harming each other in acute cardiorenal syndrome, with the markers each one releases",
+     "deco": "art/a-kidneys"
+    },
+    {
+     "id": "patients",
+     "title": "Three clinic measurements, four groups",
+     "text": "Each dot is one person, placed using how well the heart pumps, how well the kidney filters, and creatinine in the blood. CRS is acute cardiorenal syndrome, CHF heart failure, AKI kidney injury and CON healthy controls. Similar measurements were used to sort the patients, so some separation is expected.",
+     "n": 53,
+     "fig": "Fig. 2D",
+     "pic": "fig/patients",
+     "alt": "Scatter plot of patients in four groups: cardiorenal syndrome, heart failure, kidney injury and healthy controls"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "n": 61,
+   "text": "The timing of collagen separates a heart that scars from one that recovers"
+  },
+  {
+   "n": 57,
+   "text": "Reading the collagen marks in two layers of one human gland"
+  },
+  {
+   "n": 50,
+   "text": "One added oxygen on proline steadies the whole collagen helix"
+  },
+  {
+   "n": 54,
+   "text": "Eight lipids and two proteins in blood mark dilated cardiomyopathy"
+  }
+ ],
+ "why": {
+  "title": "Why we study this",
+  "body": [
+   "Heart disease and diabetes have reached epidemic proportions in India, and treating them weighs on families, hospitals and working people alike. Coronary artery disease can leave the heart scarred, and that scarring can end in heart failure.",
+   "It is still hard to say how these diseases begin, or which signs predict their course."
+  ],
+  "aims": [
+   "How heart cells and the matrix around them change as fibrosis sets in",
+   "What drives cardiac fibrosis, step by step",
+   "Which new biomarkers show heart failure getting worse"
+  ],
+  "approach": "We measure proteins and small molecules side by side. Proteomics shows which proteins change, how they are modified and what they bind. Metabolomics shows how the heart's chemistry is rewired. Together they can give a panel of blood markers that predicts disease better than any single one, and that panel has to be tested in Indian patients."
+ }
+}

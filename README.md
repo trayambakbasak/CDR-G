@@ -1,0 +1,50 @@
+# Cardiometabolic Diseases Research Group
+
+The website of Dr. Trayambak Basak's research group at IIT Mandi: https://trayambakbasak.github.io/CDR-G/
+
+Every change to the `main` branch is built and published by itself in a few minutes. Nothing needs to be installed to edit the text.
+
+## Change something
+
+Open the file on GitHub, press the pencil, edit, and commit.
+
+| To change | Edit |
+|-----------|------|
+| A news item | `content/news.json`, newest first |
+| A paper | `content/papers.json`: add it once and it reaches the list, its area, its authors and the filters |
+| A person | `content/people.json`, and a photo named by their id |
+| Research text, findings, figures | `content/research.json` |
+| The group's email, everywhere on the site | `email` in `content/lab.json` |
+| Address, map, funding, courses, how to join | `content/lab.json` |
+| Credits under the pictures | `content/art.json` and `content/credits.json` |
+
+If a change does not appear, open the **Actions** tab: a red mark means the edited file has a mistake, usually a missing comma or quote.
+
+## See it on your own computer
+
+Install [Bun](https://bun.sh), then:
+
+```
+bun install
+bun build.ts
+```
+
+Open `dist/index.html`. `bun tools/check.ts` reads every page like a visitor, on a phone, a tablet and a laptop, and says what is wrong. It needs Google Chrome.
+
+## Figures from papers
+
+The Research page shows figures from the group's own papers, exactly as published.
+
+1. Save the figure as a PNG in `assets/plates/`, and add a line for it in `tools/figures.ts`
+2. Run `bun tools/figures.ts`
+3. Add it under `figures` in `content/research.json`, with its number, its paper and its licence (`lic`: `by`, `by-nc` or `by-nc-nd`; `by` if left out)
+
+Use only a paper whose first page names a Creative Commons licence. One marked ND must be shown whole. For any other paper, ask the publisher first.
+
+## Photos of people
+
+`bun tools/portraits.ts <folder>` turns ordinary photos into the matching set. Name each file by the person's id, such as `antara-roy.jpg`. It needs a Mac.
+
+## Whose pictures these are
+
+The old engravings are in the public domain, and the micrographs and paper figures keep their own licences. Each one is credited beside the picture and at the foot of every page. Photos of people belong to the group.
