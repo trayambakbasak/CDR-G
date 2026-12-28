@@ -18,9 +18,9 @@ export const paper = (n: number) => { const p = papers.find(x => x.n === n); if 
 /** Long journal names, shortened in captions as content/lab.json says. */
 export const short = (j: string) => (lab.journals ?? []).reduce((s: string, [a, b]: string[]) => s.replace(a, b), j);
 export const out = (url: string, text: string, cls = "") => `<a${cls ? ` class="${cls}"` : ""} href="${url}" rel="noopener">${text}</a>`;
-/** The small line that says what an old picture is and where it is kept, from content/art.json. */
+/** The small line that says who made an old picture, linked to where it is kept (content/art.json). The collection and licence are in the footer under Image credits. */
 const arts: Record<string, [string, string]> = json("art.json");
-export const by = (...keys: string[]) => `<p class="from">${[...new Set(keys.map(k => { const a = arts[k]; if (!a) throw new Error(`no picture "${k}" in content/art.json`); return out(a[1], a[0]); }))].join(". ")}${keys.some(k => arts[k][1].includes("wellcome")) ? ". Wellcome Collection" : ". Wikimedia Commons"}</p>`;
+export const by = (...keys: string[]) => `<p class="from">${[...new Set(keys.map(k => { const a = arts[k]; if (!a) throw new Error(`no picture "${k}" in content/art.json`); return out(a[1], a[0]); }))].join(". ")}</p>`;
 export const cite = (n: number) => out(paper(n).url, `${esc(short(paper(n).journal))}, ${paper(n).year}`, "cite");
 export const lead: Person = { id: lab.leadId, name: lab.pi, author: lab.lead }, known = [lead, ...people.members, ...people.alumni];
 
