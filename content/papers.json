@@ -19,7 +19,8 @@
   "journal": "iScience",
   "doi": "10.1016/j.isci.2026.118594",
   "url": "https://doi.org/10.1016/j.isci.2026.118594",
-  "area": "other"
+  "area": "other",
+  "corresponding": true
  },
  {
   "n": 62,
@@ -65,7 +66,8 @@
   "journal": "American Journal of Physiology-Cell Physiology",
   "doi": "10.1152/ajpcell.90195.2026",
   "url": "https://doi.org/10.1152/ajpcell.90195.2026",
-  "area": "fibrosis"
+  "area": "fibrosis",
+  "corresponding": true
  },
  {
   "n": 60,
@@ -81,7 +83,8 @@
   "journal": "Journal of Biological Chemistry",
   "doi": "10.1016/j.jbc.2026.113259",
   "url": "https://doi.org/10.1016/j.jbc.2026.113259",
-  "area": "structure"
+  "area": "structure",
+  "corresponding": true
  },
  {
   "n": 59,
@@ -94,7 +97,8 @@
   "journal": "Biochimica et Biophysica Acta (BBA) - Proteins and Proteomics",
   "doi": "10.1016/j.bbapap.2026.141157",
   "url": "https://doi.org/10.1016/j.bbapap.2026.141157",
-  "area": "ptm"
+  "area": "ptm",
+  "corresponding": true
  },
  {
   "n": 58,
@@ -136,7 +140,8 @@
   "journal": "Biochemistry",
   "doi": "10.1021/acs.biochem.6c00162",
   "url": "https://doi.org/10.1021/acs.biochem.6c00162",
-  "area": "ptm"
+  "area": "ptm",
+  "corresponding": true
  },
  {
   "n": 56,
@@ -152,7 +157,8 @@
   "journal": "The FEBS Journal",
   "doi": "10.1111/febs.70418",
   "url": "https://doi.org/10.1111/febs.70418",
-  "area": "fibrosis"
+  "area": "fibrosis",
+  "corresponding": true
  },
  {
   "n": 55,
@@ -166,7 +172,8 @@
   "journal": "Biochemical Journal",
   "doi": "10.1042/BCJ20253467",
   "url": "https://doi.org/10.1042/BCJ20253467",
-  "area": "structure"
+  "area": "structure",
+  "corresponding": true
  },
  {
   "n": 54,
@@ -189,7 +196,8 @@
   "journal": "American Journal of Physiology-Heart and Circulatory Physiology",
   "doi": "10.1152/ajpheart.00463.2025",
   "url": "https://doi.org/10.1152/ajpheart.00463.2025",
-  "area": "biomarkers"
+  "area": "biomarkers",
+  "corresponding": true
  },
  {
   "n": 53,
@@ -207,7 +215,8 @@
   "journal": "Physiological Reports",
   "doi": "10.14814/phy2.70714",
   "url": "https://doi.org/10.14814/phy2.70714",
-  "area": "biomarkers"
+  "area": "biomarkers",
+  "corresponding": true
  },
  {
   "n": 52,
@@ -222,7 +231,8 @@
   "journal": "Nature Communications",
   "doi": "10.1038/s41467-025-62768-w",
   "url": "https://doi.org/10.1038/s41467-025-62768-w",
-  "area": "structure"
+  "area": "structure",
+  "corresponding": true
  },
  {
   "n": 51,
@@ -238,7 +248,8 @@
   "journal": "American Journal of Physiology-Cell Physiology",
   "doi": "10.1152/ajpcell.01043.2024",
   "url": "https://doi.org/10.1152/ajpcell.01043.2024",
-  "area": "fibrosis"
+  "area": "fibrosis",
+  "corresponding": true
  },
  {
   "n": 50,
@@ -252,7 +263,8 @@
   "journal": "iScience",
   "doi": "10.1016/j.isci.2025.112393",
   "url": "https://doi.org/10.1016/j.isci.2025.112393",
-  "area": "structure"
+  "area": "structure",
+  "corresponding": true
  },
  {
   "n": 49,
@@ -294,7 +306,8 @@
   "journal": "Nephrology Dialysis Transplantation",
   "doi": "10.1093/ndt/gfaf009",
   "url": "https://doi.org/10.1093/ndt/gfaf009",
-  "area": "fibrosis"
+  "area": "fibrosis",
+  "corresponding": true
  },
  {
   "n": 47,
@@ -307,7 +320,8 @@
   "journal": "Journal of Proteins and Proteomics",
   "doi": "10.1007/s42485-024-00167-3",
   "url": "https://doi.org/10.1007/s42485-024-00167-3",
-  "area": "other"
+  "area": "other",
+  "corresponding": true
  },
  {
   "n": 46,
@@ -323,7 +337,8 @@
   "journal": "Matrix Biology Plus",
   "doi": "10.1016/j.mbplus.2024.100144",
   "url": "https://doi.org/10.1016/j.mbplus.2024.100144",
-  "area": "ptm"
+  "area": "ptm",
+  "corresponding": true
  },
  {
   "n": 45,
@@ -337,7 +352,8 @@
   "journal": "Frontiers in Molecular Biosciences",
   "doi": "10.3389/fmolb.2024.1356591",
   "url": "https://doi.org/10.3389/fmolb.2024.1356591",
-  "area": "fibrosis"
+  "area": "fibrosis",
+  "corresponding": true
  },
  {
   "n": 44,
@@ -352,7 +368,8 @@
   "journal": "Cellular and Molecular Neurobiology",
   "doi": "10.1007/s10571-023-01446-1",
   "url": "https://doi.org/10.1007/s10571-023-01446-1",
-  "area": "other"
+  "area": "other",
+  "corresponding": true
  },
  {
   "n": 43,
@@ -384,7 +401,8 @@
   "journal": "Frontiers in Molecular Biosciences",
   "doi": "10.3389/fmolb.2023.1278388",
   "url": "https://doi.org/10.3389/fmolb.2023.1278388",
-  "area": "fibrosis"
+  "area": "fibrosis",
+  "corresponding": true
  },
  {
   "n": 41,
@@ -403,7 +421,8 @@
   "journal": "JACC: Asia",
   "doi": "10.1016/j.jacasi.2023.06.001",
   "url": "https://doi.org/10.1016/j.jacasi.2023.06.001",
-  "area": "biomarkers"
+  "area": "biomarkers",
+  "corresponding": true
  },
  {
   "n": 40,
@@ -417,7 +436,8 @@
   "journal": "Journal of Proteins and Proteomics",
   "doi": "10.1007/s42485-023-00110-y",
   "url": "https://doi.org/10.1007/s42485-023-00110-y",
-  "area": "biomarkers"
+  "area": "biomarkers",
+  "corresponding": true
  },
  {
   "n": 39,
@@ -448,7 +468,8 @@
   "journal": "Frontiers in Pharmacology",
   "doi": "10.3389/fphar.2023.1152055",
   "url": "https://doi.org/10.3389/fphar.2023.1152055",
-  "area": "biomarkers"
+  "area": "biomarkers",
+  "corresponding": true
  },
  {
   "n": 37,
@@ -461,7 +482,8 @@
   "journal": "Journal of Proteomics",
   "doi": "10.1016/j.jprot.2023.104842",
   "url": "https://doi.org/10.1016/j.jprot.2023.104842",
-  "area": "ptm"
+  "area": "ptm",
+  "corresponding": true
  },
  {
   "n": 36,
@@ -475,7 +497,8 @@
   "journal": "Frontiers in Molecular Biosciences",
   "doi": "10.3389/fmolb.2022.1030226",
   "url": "https://doi.org/10.3389/fmolb.2022.1030226",
-  "area": "fibrosis"
+  "area": "fibrosis",
+  "corresponding": true
  },
  {
   "n": 35,
@@ -489,7 +512,8 @@
   "journal": "Frontiers in Molecular Biosciences",
   "doi": "10.3389/fmolb.2022.892763",
   "url": "https://doi.org/10.3389/fmolb.2022.892763",
-  "area": "ptm"
+  "area": "ptm",
+  "corresponding": true
  },
  {
   "n": 34,
@@ -503,7 +527,8 @@
   "journal": "Journal of Cardiovascular Development and Disease",
   "doi": "10.3390/jcdd9060174",
   "url": "https://doi.org/10.3390/jcdd9060174",
-  "area": "biomarkers"
+  "area": "biomarkers",
+  "corresponding": true
  },
  {
   "n": 33,

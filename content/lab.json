@@ -93,45 +93,49 @@
   {
    "text": "Mass spectrometry-based mapping of the ubiquitin chaperone code",
    "by": "Nigam A, Bhunia PK, Basak T, Kasturi P",
-   "in": "Methods in Enzymology, volume 734, 2026"
+   "in": "Methods in Enzymology",
+   "at": "volume 734, 2026"
   },
   {
    "text": "Investigating collagen structure and stability at atomic and electronic scales using quantum chemistry",
    "by": "Joshi A, Basak T, Mondal B",
-   "in": "Extracellular Matrix in Disease and Tissue Engineering, Springer, 2026"
+   "in": "Extracellular Matrix in Disease and Tissue Engineering",
+   "at": "Springer, 2026"
   },
   {
    "text": "Apolipoproteins and cardiovascular diseases",
    "by": "Kaur A, Saha S, Ujjainiya R, Ray A, Basak T, Sengupta S",
-   "in": "Lipid Analysis in Biology, Health and Disease, Academic Press, 2025",
-   "url": "https://www.sciencedirect.com/science/article/abs/pii/B9780443191169000324"
+   "in": "Lipid Analysis in Biology, Health and Disease",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/B9780443191169000324",
+   "at": "Academic Press, 2025"
   },
   {
    "text": "Proteomics",
    "by": "Varshney S, Basak T, Dutta M, Sengupta S",
-   "in": "Mass Spectrometry in Chemical Biology, Royal Society of Chemistry, 2017"
+   "in": "Mass Spectrometry in Chemical Biology",
+   "at": "Royal Society of Chemistry, 2017"
   }
  ],
  "funding": [
   {
    "name": "Anusandhan National Research Foundation",
    "short": "ANRF",
-   "now": true,
+   "logo": "fund/anrf",
    "grants": [
-    [
-     "Core Research Grant",
-     "2023 to 2026"
-    ],
     [
      "Advanced Research Grant",
      "2026 to 2029"
+    ],
+    [
+     "Core Research Grant",
+     "2023 to 2026",
+     "completed"
     ]
    ]
   },
   {
    "name": "Department of Biotechnology",
    "short": "DBT",
-   "now": true,
    "grants": [
     [
      "Research project",
@@ -140,40 +144,54 @@
     [
      "Research project",
      "2026 to 2029"
+    ],
+    [
+     "Research project",
+     "2027 to 2032"
     ]
    ]
   },
   {
    "name": "Indian Council of Medical Research",
    "short": "ICMR",
-   "now": false,
+   "logo": "fund/icmr",
    "grants": [
     [
      "Research project",
-     "2021 to 2025"
+     "2021 to 2025",
+     "completed"
     ]
    ]
   },
   {
    "name": "Indian Institute of Technology Mandi",
    "short": "IIT Mandi",
-   "now": false,
+   "logo": "iitmandi",
    "grants": [
     [
      "Seed grant",
-     "2021 to 2023"
+     "2021 to 2023",
+     "completed"
     ]
    ]
   }
  ],
  "partners": [
   [
+   "Collaborators",
+   [
+    "Dr. Bhaskar Mondal, IIT Mandi",
+    "Dr. Dilip Kumar, Ashoka University",
+    "Dr. Moupriya Das, IIT Mandi"
+   ]
+  ],
+  [
    "Clinical partners",
    "AIIMS New Delhi, PGIMER Chandigarh, IGMC Shimla, Apollo Hospitals Chennai"
   ],
   [
    "Research partners",
-   "IIT Madras, Ashoka University, BRIC-NIBMG, and Dr. Bhaskar Mondal's group at IIT Mandi"
+   "IIT Madras, Ashoka University and BRIC-NIBMG"
   ]
  ],
  "joinIntro": "We work across clinics, animal models, mass spectrometry and computation, so there is room for biologists and for people who code.",
@@ -456,23 +474,24 @@
   {
    "text": "Proteomics uncovers the mystery of infection and sterile inflammation in acute-on-chronic liver failure patients: a prospective study",
    "by": "Garg P, Verma N, Valsan AK, Sarohi V, Sharma M, Basak T, Kaur P, De A, Premkumar M, Taneja S, Duseja A, Singh V",
-   "in": "Journal of Clinical and Experimental Hepatology, volume 12, S7 to S8, 2022",
-   "url": "https://doi.org/10.1016/j.jceh.2022.07.016"
+   "in": "Journal of Clinical and Experimental Hepatology",
+   "url": "https://doi.org/10.1016/j.jceh.2022.07.016",
+   "at": "volume 12, S7 to S8, 2022"
   }
  ],
  "duties": [
   [
    "Duties at the institute",
    [
-    "Chair, Institute Animal Ethics Committee",
     "Chair, PhD admission committee, School of Biosciences and Bioengineering",
-    "Co-coordinator, Small Animal Research Facility",
     "Chair, website management committee of the School"
    ]
   ],
   [
    "Earlier duties",
    [
+    "Chair, Institute Animal Ethics Committee",
+    "Co-coordinator, Small Animal Research Facility",
     "Member Secretary, Institute Ethical Committee (Human)",
     "Member, Institute Animal Ethics Committee",
     "Member, biosafety committee of the BioX Centre labs",
@@ -489,5 +508,6 @@
    "Office",
    "01905-267262"
   ]
- ]
+ ],
+ "starNote": "An asterisk (*) marks the papers where Dr. Basak is a corresponding author."
 }

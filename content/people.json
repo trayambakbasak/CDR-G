@@ -49,7 +49,7 @@
    "work": "Collagen prolyl hydroxylation in cardiovascular disease",
    "area": "ptm",
    "from": "BSc, University of Calcutta. MSc in Applied Microbiology, Banaras Hindu University",
-   "joint": "Joint with Dr. Dilip Kumar, Ashoka University"
+   "co": "Dr. Dilip Kumar, Ashoka University"
   },
   {
    "id": "yanjan-sharma",
@@ -69,7 +69,7 @@
    "work": "Quantum mechanics of collagen stability",
    "area": "structure",
    "from": "MSc in Microbiology, G. B. Pant University",
-   "joint": "Joint with Dr. Bhaskar Mondal",
+   "co": "Dr. Bhaskar Mondal, IIT Mandi",
    "likes": "novels and dance"
   },
   {
@@ -90,7 +90,7 @@
    "work": "The structure of lysyl oxidase, which crosslinks collagen",
    "area": "structure",
    "from": "BSc in Biosciences, Jamia Millia Islamia. MSc in Biomedical Sciences, University of Delhi",
-   "joint": "Joint with Dr. Dilip Tiwari, Ashoka University",
+   "co": "Dr. Dilip Kumar, Ashoka University",
    "likes": "painting and dance"
   },
   {
@@ -140,21 +140,31 @@
    "author": "Nigam A"
   },
   {
-   "name": "Shriya Srivastava",
-   "was": "2020 to 2021",
-   "now": "PhD student, Weizmann Institute of Science"
+   "id": "aritra-biswas",
+   "name": "Aritra Biswas",
+   "was": "MTech, 2024 to 2025",
+   "now": ""
   },
   {
+   "id": "hiya-jain",
    "name": "Hiya Jain",
    "was": "BTech, Bioengineering, 2023 to 2024",
    "now": "IIM Ahmedabad"
   },
   {
+   "id": "nagendra-patel",
    "name": "Nagendra Patel",
    "was": "MTech, Biotechnology, 2023 to 2024",
    "now": ""
   },
   {
+   "id": "shriya-srivastava",
+   "name": "Shriya Srivastava",
+   "was": "2020 to 2021",
+   "now": "PhD student, Weizmann Institute of Science"
+  },
+  {
+   "id": "anik-biswas",
    "name": "Anik Biswas",
    "was": "2020 to 2021",
    "now": ""
