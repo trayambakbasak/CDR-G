@@ -86,18 +86,57 @@
     {
      "id": "days",
      "title": "Thirty days, from muscle to scar",
-     "text": "Heart tissue from injured mice, stained so that muscle shows red and collagen blue. At the start there is hardly any blue. By day 30, close to a tenth of the area is collagen.",
+     "text": "Heart tissue from injured mice, stained so that muscle shows red and collagen blue. The genes for collagen peak early. The collagen itself keeps building up.",
      "n": 61,
-     "fig": "Fig. 1D and E",
+     "fig": "Fig. 1D, E and F",
      "lic": "by-nc",
-     "pic": "fig/thirty-days",
-     "alt": "Five stained sections of mouse heart, from day 0 to day 30 after injury, with blue collagen spreading through red muscle, and a chart of the collagen area",
-     "side": {
-      "pic": "fig/two-animals",
-      "alt": "Chart of collagen over thirty days: the mouse line climbs, the zebrafish line stays near its start",
-      "text": "The same thirty days in numbers. Collagen climbs in the mouse (red) and stays near its start in the zebrafish (green).",
-      "fig": "Fig. 5D"
-     }
+     "pic": "fig/day-by-day",
+     "alt": "Five stained sections of mouse heart, from day 0 to day 30 after injury, with blue collagen spreading through red muscle; a chart of the collagen area climbing; and charts of three collagen genes that peak on day 3",
+     "notes": [
+      [
+       "Day 3",
+       "Three collagen genes are more than three times as active as before the injury. There is still hardly any blue."
+      ],
+      [
+       "Day 18",
+       "The genes are back to normal. The collagen is not: it now covers about 8% of the area."
+      ],
+      [
+       "Day 30",
+       "Close to a tenth of the area is collagen."
+      ]
+     ],
+     "phone": "fig/thirty-days",
+     "more": [
+      {
+       "pic": "fig/heart-weakens",
+       "alt": "Chart: the share of blood the heart pumps out per beat falls from about 76% to about 65% over thirty days",
+       "title": "The heart weakens",
+       "text": "Before the injury, the main chamber pumps out about 76% of its blood with each beat. By day 30 it is about 65%.",
+       "fig": "Fig. 1B"
+      },
+      {
+       "pic": "fig/how-fast",
+       "alt": "Chart: the speed of collagen build-up rises, peaks around day 12 and falls close to zero by day 30",
+       "title": "Fastest around day 12",
+       "text": "An equation fitted to the measurements shows collagen building up fastest around day 12, then slowing almost to a stop by day 30.",
+       "fig": "Fig. 2D"
+      },
+      {
+       "pic": "fig/same-end",
+       "alt": "Chart: many curves that start at different amounts of collagen and all meet at the same level",
+       "title": "Many starts, one end",
+       "text": "Start the same equation with a little collagen or a lot, and it settles at the same amount: about 12 times normal.",
+       "fig": "Fig. 2C"
+      },
+      {
+       "pic": "fig/two-animals",
+       "alt": "Chart of collagen over thirty days: the mouse line climbs, the zebrafish line stays near its start",
+       "title": "The zebrafish recovers",
+       "text": "Collagen climbs in the mouse (red). In the zebrafish (green) it dips in the first week, then returns to about 95% of where it began.",
+       "fig": "Fig. 5D"
+      }
+     ]
     },
     {
      "id": "scars",
@@ -219,7 +258,7 @@
     {
      "id": "helices",
      "title": "One added oxygen, a steadier helix",
-     "text": "Below, a model collagen helix with plain proline. Above, the same helix built with 4-hydroxyproline, the form the body's enzymes make. It withstands more heat.",
+     "text": "The lower helix is a model of collagen with plain proline. The upper one is built with 4-hydroxyproline, the form the body's enzymes make. It withstands more heat.",
      "n": 55,
      "fig": "Fig. 1C",
      "pic": "fig/two-helices",
