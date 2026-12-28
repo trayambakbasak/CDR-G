@@ -12,6 +12,7 @@ Open the file on GitHub, press the pencil, edit, and commit.
 |-----------|------|
 | A news item | `content/news.json`, newest first |
 | A paper | `content/papers.json`: add it once and it reaches the list, its area, its authors and the filters |
+| An event with photos | `content/life.json`, and the photos (see below) |
 | A person | `content/people.json`, and a photo named by their id |
 | Research text, findings, figures | `content/research.json` |
 | The group's email, everywhere on the site | `email` in `content/lab.json` |
@@ -41,9 +42,19 @@ The Research page shows figures from the group's own papers, exactly as publishe
 
 Use only a paper whose first page names a Creative Commons licence. One marked ND must be shown whole. For any other paper, ask the publisher first.
 
+## Event photos
+
+`bun tools/photos.ts <folder>` makes the web copies for the Lab life page and removes camera and location data. Name each file as you call it in `content/life.json`, such as `defence-1.jpg`. Use only real photographs, and ask the people in them first.
+
 ## Photos of people
 
 `bun tools/portraits.ts <folder>` turns ordinary photos into the matching set. Name each file by the person's id, such as `antara-roy.jpg`. It needs a Mac.
+
+If hair looks rough at the edge, use the three-step way described at the top of `tools/portraits.ts`: it lets a stronger free program draw the outline, on your own computer. Never patch a cut-out by hand: if a group photo does not cut cleanly, show the whole photo.
+
+## Keeping the site light
+
+The build makes every picture in several sizes and in two formats, and each screen takes the smallest one that is sharp enough. After adding or changing a picture, run `bun tools/quality.ts`: it finds the lightest file that still looks like the original, and saves the setting in `assets/quality.json`. A picture without a setting is served at a high one.
 
 ## Whose pictures these are
 

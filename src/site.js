@@ -1,6 +1,6 @@
 // Every page: the menu that comes back on the way up, quiet arrivals, the place marker on Research.
 (() => { const R = document.documentElement, hd = document.querySelector('header.site'), still = matchMedia('(prefers-reduced-motion:reduce)').matches; R.classList.add('js');
-  let see = [...document.querySelectorAll('.see')], par = still ? [] : [...document.querySelectorAll('.par')], walk = still ? [] : [...document.querySelectorAll('.walk>img')], last = scrollY; const jump = document.querySelector('.jump'), areas = [...document.querySelectorAll('.area')]; let here = '';
+  let see = [...document.querySelectorAll('.see')], par = still ? [] : [...document.querySelectorAll('.par')], walk = still ? [] : [...document.querySelectorAll('.walk img')], last = scrollY; const jump = document.querySelector('.jump'), areas = [...document.querySelectorAll('.area')]; let here = '';
   const fit = () => R.style.setProperty('--hh', hd.offsetHeight + 'px');
   const go = () => { const y = scrollY, H = innerHeight; see = see.filter(e => { const on = e.getBoundingClientRect().top < H * .86; if (on) e.classList.add('in'); return !on; });
     if (!R.classList.contains('far')) { if (y > hd.offsetHeight + 260) { hd.style.transition = 'none'; R.classList.add('far'); fit(); hd.style.transition = ''; } } else if (y < 4) R.classList.remove('far', 'up');

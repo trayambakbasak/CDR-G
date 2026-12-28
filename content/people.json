@@ -1,16 +1,6 @@
 {
  "members": [
   {
-   "id": "sanchari-chakraborty",
-   "name": "Sanchari Chakraborty",
-   "role": "PhD scholar",
-   "since": 2022,
-   "work": "The matrix left behind after a heart attack",
-   "area": "fibrosis",
-   "from": "BSc and MSc in Zoology, University of Calcutta",
-   "author": "Chakraborty S"
-  },
-  {
    "id": "shubham-saha",
    "name": "Shubham Saha",
    "role": "PhD scholar",
@@ -19,6 +9,16 @@
    "area": "biomarkers",
    "from": "BSc in Zoology, University of Calcutta. MSc in Human Genetics, Central University of Punjab",
    "author": "Saha S"
+  },
+  {
+   "id": "sanchari-chakraborty",
+   "name": "Sanchari Chakraborty",
+   "role": "PhD scholar",
+   "since": 2022,
+   "work": "The matrix left behind after a heart attack",
+   "area": "fibrosis",
+   "from": "BSc and MSc in Zoology, University of Calcutta",
+   "author": "Chakraborty S"
   },
   {
    "id": "antara-roy",
