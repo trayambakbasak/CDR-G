@@ -149,7 +149,8 @@
      "Research project",
      "2027 to 2032"
     ]
-   ]
+   ],
+   "logo": "fund/dbt"
   },
   {
    "name": "Indian Council of Medical Research",
@@ -518,6 +519,7 @@
   {
    "name": "Department of Science and Technology",
    "short": "DST",
+   "logo": "fund/dst",
    "text": "DST-FIST, for the School of Biosciences and Bioengineering"
   }
  ],
