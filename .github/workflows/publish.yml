@@ -20,6 +20,12 @@ jobs:
         with:
           bun-version: "1.4.5"
       - run: bun install --frozen-lockfile
+      # Finished pictures are kept between runs, so only new ones are made
+      - uses: actions/cache@v6
+        with:
+          path: .cache
+          key: pictures-${{ hashFiles('assets/**', 'build.ts', 'src/engine.ts') }}
+          restore-keys: pictures-
       - run: bun build.ts --launch --url https://trayambakbasak.github.io/CDR-G/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
