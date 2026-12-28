@@ -8,6 +8,7 @@ const jobs: [from: string, to: string, panel?: [left: number, top: number, width
   ["paper55-fig1", "two-helices", [0, 1812, 2205, 1067]], // Biochemical Journal 2026, Fig. 1C
   ["paper53-fig1", "heart-kidney"], // Physiological Reports 2025, Fig. 1
   ["paper53-fig2", "patients", [640, 770, 754, 621]], // Physiological Reports 2025, Fig. 2D
+  ["paper61-fig5d", "two-animals"], // AJP-Cell Physiology 2026, Fig. 5D, CC BY-NC
   ["paper61-fig1de", "thirty-days"], // AJP-Cell Physiology 2026, Fig. 1D and E, CC BY-NC
   ["paper51-fig1", "two-scars"], // AJP-Cell Physiology 2025, Fig. 1, whole, CC BY-NC-ND
   ["paper51-fig3", "collagen-made"], // AJP-Cell Physiology 2025, Fig. 3, whole, CC BY-NC-ND

@@ -55,6 +55,45 @@
      "note": "The heart heals"
     }
    },
+   "echo": {
+    "title": "Slowed five times, it beats like yours",
+    "text": "A mouse heart squeezes more than five times a second, too fast to follow. Here is one beat slowed down. The ring is the wall of the main pumping chamber, seen across by ultrasound.",
+    "beat": 915,
+    "alt": "Ultrasound of a mouse heart in cross-section, slowed down: a ring of muscle tightens and opens",
+    "readsTitle": "What we read from it",
+    "reads": [
+     {
+      "pic": "walls",
+      "size": [
+       1296,
+       496
+      ],
+      "label": "The walls",
+      "note": "Two seconds along one line, eleven beats. The dark gap is the chamber. It narrows each time the walls squeeze.",
+      "alt": "Ultrasound trace of the heart walls over two seconds: they move together eleven times"
+     },
+     {
+      "pic": "shape",
+      "size": [
+       930,
+       610
+      ],
+      "label": "The shape",
+      "note": "The same chamber lengthwise, from end to end.",
+      "alt": "Ultrasound of a mouse heart seen lengthwise: a long dark chamber with a bright lower wall"
+     },
+     {
+      "pic": "blood",
+      "size": [
+       1088,
+       427
+      ],
+      "label": "The blood",
+      "note": "How fast blood flows in. Each beat brings a quick rush, then a smaller push.",
+      "alt": "Ultrasound trace of blood speed: at each beat a tall spike followed by a shorter one"
+     }
+    ]
+   },
    "figures": [
     {
      "id": "days",
@@ -64,7 +103,13 @@
      "fig": "Fig. 1D and E",
      "lic": "by-nc",
      "pic": "fig/thirty-days",
-     "alt": "Five stained sections of mouse heart, from day 0 to day 30 after injury, with blue collagen spreading through red muscle, and a chart of the collagen area"
+     "alt": "Five stained sections of mouse heart, from day 0 to day 30 after injury, with blue collagen spreading through red muscle, and a chart of the collagen area",
+     "side": {
+      "pic": "fig/two-animals",
+      "alt": "Chart of collagen over thirty days: the mouse line climbs, the zebrafish line stays near its start",
+      "text": "The same thirty days in numbers. Collagen climbs in the mouse (red) and stays near its start in the zebrafish (green).",
+      "fig": "Fig. 5D"
+     }
     },
     {
      "id": "scars",
@@ -74,7 +119,8 @@
      "fig": "Fig. 1",
      "lic": "by-nc-nd",
      "pic": "fig/two-scars",
-     "alt": "Diagram of a healthy heart, a heart after an attack and a heart under pressure overload, each shown from organ to cell to matrix"
+     "alt": "Diagram of a healthy heart, a heart after an attack and a heart under pressure overload, each shown from organ to cell to matrix",
+     "deco": "art/a-leeuwenhoek"
     }
    ]
   },
@@ -124,7 +170,8 @@
      "fig": "Fig. 3",
      "lic": "by-nc-nd",
      "pic": "fig/collagen-made",
-     "alt": "Diagram of collagen being made inside a cell, leaving it, and being crosslinked outside into a healthy or a fibrotic matrix"
+     "alt": "Diagram of collagen being made inside a cell, leaving it, and being crosslinked outside into a healthy or a fibrotic matrix",
+     "rope": "Three chains wound into one rope. The yellow dots are oxygens that enzymes add."
     },
     {
      "id": "sugars",
