@@ -43,54 +43,42 @@
     "text": "After an injury, collagen in a mouse heart climbs and stays. In a zebrafish it breaks down early and returns toward its starting level.",
     "n": 61,
     "left": {
-     "pic": "art/a-mice",
-     "alt": "Etching of two field mice",
+     "pic": "art/a-mice-night",
+     "alt": "Etching of two field mice, one sitting on a stone",
      "label": "Mouse",
      "note": "The scar stays"
     },
     "right": {
-     "pic": "art/a-danio",
-     "alt": "A zebrafish, gold with blue stripes",
+     "pic": "art/a-rerio-night",
+     "alt": "Drawing of a zebrafish from 1878: a slim striped fish with two fine feelers",
      "label": "Zebrafish",
      "note": "The heart heals"
     }
    },
    "echo": {
-    "title": "Slowed five times, it beats like yours",
-    "text": "A mouse heart squeezes more than five times a second, too fast to follow. Here is one beat slowed down. The ring is the wall of the main pumping chamber, seen across by ultrasound.",
-    "beat": 915,
-    "alt": "Ultrasound of a mouse heart in cross-section, slowed down: a ring of muscle tightens and opens",
-    "readsTitle": "What we read from it",
-    "reads": [
+    "title": "A heartbeat, stretched out in time",
+    "text": "A mouse heart squeezes more than five times a second, too fast to follow. Here it is slowed five times. Each ring is the wall of the main pumping chamber, seen across by ultrasound, one moment behind the next.",
+    "alt": "Ultrasound cross-sections of a beating mouse heart, standing one behind another like a tunnel that narrows and widens",
+    "traceAlt": "A beating mouse heart in cross-section, writing its own recording: the walls closing in on the chamber at each beat, the ECG, and blood flowing in",
+    "labels": [
      {
-      "pic": "walls",
-      "size": [
-       1296,
-       496
-      ],
-      "label": "The walls",
-      "note": "Two seconds along one line, eleven beats. The dark gap is the chamber. It narrows each time the walls squeeze.",
-      "alt": "Ultrasound trace of the heart walls over two seconds: they move together eleven times"
+      "id": "chamber",
+      "name": "Chamber",
+      "note": "narrows with each squeeze"
      },
      {
-      "pic": "shape",
-      "size": [
-       930,
-       610
-      ],
-      "label": "The shape",
-      "note": "The same chamber lengthwise, from end to end.",
-      "alt": "Ultrasound of a mouse heart seen lengthwise: a long dark chamber with a bright lower wall"
+      "id": "ecg",
+      "name": "Heartbeat",
+      "note": "ECG"
      },
      {
-      "pic": "blood",
-      "size": [
-       1088,
-       427
-      ],
-      "label": "The blood",
-      "note": "How fast blood flows in. Each beat brings a quick rush, then a smaller push.",
-      "alt": "Ultrasound trace of blood speed: at each beat a tall spike followed by a shorter one"
+      "id": "blood",
+      "name": "Blood",
+      "note": "filling the chamber"
+     },
+     {
+      "id": "mm",
+      "note": "1 mm"
      }
     ]
    },
