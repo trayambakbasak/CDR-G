@@ -10,6 +10,8 @@ const jobs: [from: string, to: string, panel?: [left: number, top: number, width
   ["paper53-fig2", "patients", [640, 770, 754, 621]], // Physiological Reports 2025, Fig. 2D
   ["paper61-fig5d", "two-animals"], // AJP-Cell Physiology 2026, Fig. 5D, CC BY-NC
   ["paper61-fig1de", "thirty-days"], // AJP-Cell Physiology 2026, Fig. 1D and E, CC BY-NC
+  /* the same panel's photographs on their own, for the News card on Home, which writes the day under each */
+  ...([[0, 107, 87], [3, 596, 87], [8, 95, 514], [18, 595, 514], [30, 97, 932]] as const).map(([d, x, y]) => ["paper61-fig1de", `day-${d}`, [x + 2, y + 2, 426, 318]] as [string, string, [number, number, number, number]]),
   ["paper51-fig1", "two-scars"], // AJP-Cell Physiology 2025, Fig. 1, whole, CC BY-NC-ND
   ["paper51-fig3", "collagen-made"], // AJP-Cell Physiology 2025, Fig. 3, whole, CC BY-NC-ND
   ["paper54-fig1", "blood-study"] ]; // AJP-Heart and Circulatory Physiology 2025, Fig. 1
