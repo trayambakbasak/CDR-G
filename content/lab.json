@@ -11,8 +11,8 @@
  ],
  "map": "https://www.google.com/maps/search/?api=1&query=IIT+Mandi+South+Campus+Kamand",
  "institute": "https://iitmandi.ac.in/",
- "description": "The Cardiometabolic Diseases Research Group, led by Dr. Trayambak Basak, studies collagen and cardiac fibrosis: how scars form in the heart, how collagen is modified, and which signals in blood reveal heart disease.",
- "statement": "When heart muscle dies, collagen takes its place. That scar keeps the heart from rupturing, then stiffens it, which can end in heart failure. We study how the scar forms, what changes on the collagen inside it, and which signals in the blood give it away.",
+ "description": "The Cardiometabolic Diseases Research Group, led by Dr. Trayambak Basak, studies extracellular matrix remodeling, collagen and cardiac fibrosis: how scars form in the heart, how collagen is modified, and which signals in blood reveal heart disease.",
+ "statement": "When heart muscle dies, collagen takes its place. That scar keeps the heart from rupturing, then stiffens it, which can end in heart failure. We study this extracellular matrix remodeling: how the scar forms, what changes on the collagen inside it, and which signals in the blood give it away.",
  "piBio": "Trayambak Basak trained in Zoology at the University of Calcutta, took a PhD at CSIR-IGIB in New Delhi, and worked on collagen at Vanderbilt University Medical Center before starting the lab in October 2019.",
  "piRoles": [
   "Associate Editor, Journal of Proteins and Proteomics",
@@ -425,6 +425,10 @@
  "earlierTitle": "Before the lab, 2011 to 2019",
  "contactLinks": [
   [
+   "Google Scholar",
+   "https://scholar.google.com/citations?user=jxY25lEAAAAJ&hl=en"
+  ],
+  [
    "ORCID",
    "https://orcid.org/0000-0001-7683-3189"
   ],
@@ -509,5 +513,37 @@
    "01905-267262"
   ]
  ],
- "starNote": "An asterisk (*) marks the papers where Dr. Basak is a corresponding author."
+ "starNote": "An asterisk (*) marks the papers where Dr. Basak is a corresponding author.",
+ "support": [
+  {
+   "name": "Department of Science and Technology",
+   "short": "DST",
+   "text": "DST-FIST, for the School of Biosciences and Bioengineering"
+  }
+ ],
+ "citations": {
+  "url": "https://scholar.google.com/citations?user=jxY25lEAAAAJ&hl=en",
+  "read": "December 2026",
+  "total": 1861,
+  "h": 25,
+  "i10": 36,
+  "first": 2012,
+  "years": [
+   8,
+   28,
+   36,
+   55,
+   91,
+   92,
+   93,
+   146,
+   146,
+   153,
+   151,
+   169,
+   156,
+   225,
+   297
+  ]
+ }
 }
