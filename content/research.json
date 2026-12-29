@@ -80,6 +80,22 @@
       "id": "mm",
       "note": "1 mm"
      }
+    ],
+    "scans": [
+     {
+      "pic": "fig/scan-across",
+      "name": "Seen across",
+      "note": "The view behind the rings and the recording above",
+      "alt": "Ultrasound scan of a mouse heart cut across: a dark round chamber inside its wall, with a millimetre ruler at the side",
+      "marks": [["Front wall", 49.5, 22], ["Chamber", 49.5, 39], ["Back wall", 49.5, 57]]
+     },
+     {
+      "pic": "fig/scan-along",
+      "name": "Seen lengthwise",
+      "note": "The chamber as a long oval, with the tip of the heart at the left",
+      "alt": "Ultrasound scan of a mouse heart cut lengthwise: a long dark chamber that closes at the tip of the heart on the left, with a millimetre ruler at the side",
+      "marks": [["Front wall", 38, 23], ["Chamber", 36, 38.5], ["Back wall", 31, 52]]
+     }
     ]
    },
    "figures": [
