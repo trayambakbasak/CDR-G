@@ -1,0 +1,20 @@
+/* The dark version: the same atlas printed at night. The page turns to deep ink; the maroon, red, blue and gold bands stay, and so do the white sheets under the papers' figures. style.css names every ground and ink that turns; here they get their night values. */
+.lamp{display:grid;place-items:center;flex:none;width:2.7rem;height:2.7rem;margin:0 -.6rem;padding:0;border:0;border-radius:50%;background:none;color:inherit;transition:background-color .2s,rotate .5s cubic-bezier(.2,.7,.2,1)}.lamp:hover{background:color-mix(in srgb,currentColor 12%,transparent);rotate:-18deg}.lamp svg{width:1.45rem;height:1.45rem;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.lamp .crescent{fill:currentColor}.lamp .rays circle{fill:currentColor}.lamp .rays,.night{display:none}header.site nav{margin-left:auto}
+[data-theme=dark] :is(.lamp .rays,.night){display:block}[data-theme=dark] :is(.lamp .crescent,.day){display:none}
+.turning header.site{view-transition-name:none}.turning::view-transition-old(root),.turning::view-transition-new(root){animation:none;mix-blend-mode:normal}.turning::view-transition-group(root){animation-duration:.62s}
+[data-theme=dark]{color-scheme:dark;--ice:#0f0d1e;--paper:#17142b;--ground:#17142b;--surface:#17142b;--bar:#17142b;--ink:#f4f1fb;--soft:#b7b2d0;--rule:#393459;--quiet:#8a86a8;--link:#93bcff;--warm:#ff8a90;--mark:#6ea2f7;--focus:#ffc62e;--over:#f4f1fb;--onover:#1a1533;--dark:#1f1a3d;--foot:#090713;--dusk:#17296a;--rod:#5d86c9;--h-res:#101d54;--h-pub:#17142b;--h-peo:#4b0d22;--h-new:#0f3a33;--m-sky:#1a2850;--m-pink:#451829;--m-mint:#17392f;--m-gold:#4a3412}
+/* what stays gold, red or white keeps its dark ink */
+[data-theme=dark] :is(.come,.book,.f-sugars,.k-3 a,.next[href^=joi],.pg-join .head,.pg-404 .head,.scape,.p1 .btn,.p4 .btn,html:not(.far) .pg-join header.site,html:not(.far) .pg-404 header.site){--ink:#1a1533;--soft:#4c4a68;--link:#2663c9;--over:#1a1533;--onover:#fff;--focus:#2663c9}[data-theme=dark] :is(.come,.book,.f-sugars,.next[href^=joi],.pg-join .head,.pg-404 .head){color:var(--ink)}
+[data-theme=dark]:not(.far) :is(.pg-join,.pg-404) header.site{--over:#1a1533;--onover:#fff;color:#1a1533}[data-theme=dark]:not(.far) :is(.pg-join,.pg-404) header.site .day{display:block}[data-theme=dark]:not(.far) :is(.pg-join,.pg-404) header.site .night{display:none}
+[data-theme=dark] .ph .initials{color:#1a1533}[data-theme=dark] .alumni .initials{color:var(--soft)}
+/* Home: the heart lit from behind */
+[data-theme=dark] .disc{background:radial-gradient(circle at 42% 46%,#3f6be0,#1f3a96 46%,#15245c 78%);box-shadow:0 0 9rem rgba(63,107,224,.28)}[data-theme=dark] .p3{background:#16256a linear-gradient(#1a2e78,#101c4c)}[data-theme=dark] .sun{box-shadow:0 0 7rem rgba(255,198,46,.35)}
+/* prints made in dark ink are printed in light */
+[data-theme=dark] :is(.print,.h-publications,.f-scars .deco){filter:brightness(2.5) hue-rotate(22deg) saturate(.92)}[data-theme=dark] :is(.companion,.h-news){filter:brightness(1.12) sepia(.25)}
+/* the heartbeat as a scanner shows it, light on black */
+[data-theme=dark] .trace{--ink:#101010;filter:invert(1)}[data-theme=dark] .scans{background:#000}[data-theme=dark] .scans figure+figure div{box-shadow:-1px 0 #555}
+/* logos and frames */
+[data-theme=dark] .mark:not(b) img{background:#fff;border-radius:6px;padding:.4rem .5rem}[data-theme=dark] .collage figure::before{filter:brightness(1.9)}[data-theme=dark] .cites .years i{background:#3d5fae}[data-theme=dark] .cites .years i:last-child{background:var(--gal)}[data-theme=dark] .far.up header.site{box-shadow:0 1px 0 var(--rule)}[data-theme=dark] .page img{filter:brightness(.93)}
+@media(max-width:900px){.lamp{order:1}header.site nav{order:2;margin-left:0}}
+/* on a phone it stands in the corner, beside the name */
+@media(max-width:700px){.lamp{position:absolute;right:var(--pad);top:1.15rem}.far .lamp{display:none}.brand b{font-size:min(1.2rem,4.9vw)}html:not(.far) .pg-index .brand b{font-size:min(1.25rem,5vw)}}

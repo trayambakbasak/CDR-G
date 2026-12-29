@@ -32,6 +32,10 @@ bun build.ts
 
 Open `dist/index.html`. `bun tools/check.ts` reads every page like a visitor, on a phone, a tablet and a laptop, and says what is wrong. It needs Google Chrome.
 
+## Light and dark
+
+The switch in the menu turns the site dark. Until a reader uses it, the site follows their device. `styles/atlas/style.css` gives every ground and ink a name; `styles/atlas/night.css` holds their night values and the few pictures that need a lighter print. Figures from papers stay as published, on white. After a change, run `bun tools/check.ts --dark` as well.
+
 ## Figures from papers
 
 The Research page shows figures from the group's own papers, exactly as published.
