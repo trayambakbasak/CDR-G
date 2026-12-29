@@ -1,0 +1,10 @@
+// Dark copies of the pictures that are printed in dark ink: bun tools/dark.ts   (reads and writes assets/art/ and assets/beat/)
+// A picture called name-dark is shown in place of name in the dark version (see pic in src/engine.ts). They are printed here, once: a browser that recolours a large moving picture by itself stutters while the reader scrolls (2026-12-29).
+import sharp from "sharp"; const root = new URL("../assets/", import.meta.url).pathname, done = (n: string, i: { width: number; height: number; size: number }) => console.log(n, `${i.width}x${i.height}`, `${(i.size / 1024).toFixed(0)} KB`);
+/** one flat ink, as strong as the original at every point */
+const ink = async (name: string, [r, g, b]: number[], lift = 1) => { const { data: d, info: i } = await sharp(`${root}art/${name}.webp`).ensureAlpha().raw().toBuffer({ resolveWithObject: true }); for (let p = 0; p < d.length; p += 4) { d[p] = r; d[p + 1] = g; d[p + 2] = b; d[p + 3] = Math.round(255 * (d[p + 3] / 255) ** lift); } done(name + "-dark", await sharp(d, { raw: { width: i.width, height: i.height, channels: 4 } }).webp({ quality: 86, alphaQuality: 90, effort: 6 }).toFile(`${root}art/${name}-dark.webp`)); };
+/** the same print in a lighter tone */
+const tone = async (name: string, brightness: number, saturation: number, hue: number) => done(name + "-dark", await sharp(`${root}art/${name}.webp`).modulate({ brightness, saturation, hue }).webp({ quality: 86, alphaQuality: 90, effort: 6 }).toFile(`${root}art/${name}-dark.webp`));
+/** a recording in grey ink on a clear ground, turned to light on black */
+const light = async (name: string, avif: number, webp: number) => { const s = await sharp(`${root}beat/${name}.webp`).negate({ alpha: false }).png().toBuffer(); done(name + "-dark.avif", await sharp(s).avif({ quality: avif, effort: 6 }).toFile(`${root}beat/${name}-dark.avif`)); done(name + "-dark.webp", await sharp(s).webp({ quality: webp, alphaQuality: 70, effort: 6 }).toFile(`${root}beat/${name}-dark.webp`)); };
+await Promise.all([ink("a-leeuwenhoek", [255, 141, 138], .8), tone("a-fibres", 1.5, .72, -12), light("half", 52, 60), light("strip", 54, 65)]);

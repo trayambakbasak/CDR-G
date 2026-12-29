@@ -34,7 +34,7 @@ Open `dist/index.html`. `bun tools/check.ts` reads every page like a visitor, on
 
 ## Light and dark
 
-The switch in the menu turns the site dark. Until a reader uses it, the site follows their device. `styles/atlas/style.css` gives every ground and ink a name; `styles/atlas/night.css` holds their night values and the few pictures that need a lighter print. Figures from papers stay as published, on white. After a change, run `bun tools/check.ts --dark` as well.
+The switch in the menu turns the site dark. Until a reader uses it, the site follows their device. `styles/atlas/style.css` gives every ground and ink a name; `styles/atlas/night.css` holds their night values and the two rules that keep the colours together. A picture printed in dark ink has a dark copy, `name-dark`, made by `bun tools/dark.ts`. Figures from papers stay as published, on white. After a change, run `bun tools/check.ts --dark` as well.
 
 ## Figures from papers
 
