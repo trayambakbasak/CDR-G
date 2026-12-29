@@ -22,10 +22,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- content/citations.json; then exit 0; fi
+          if git diff --quiet -- src/data/citations.json; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Citations: new numbers from Google Scholar" -- content/citations.json
+          git commit -m "Citations: new numbers from Google Scholar" -- src/data/citations.json
           git pull --rebase
           git push
           # A push made by a workflow does not start another one, so publishing is started here

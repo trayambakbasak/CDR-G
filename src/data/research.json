@@ -1,43 +1,12 @@
 {
- "intro": "How does disease remodel the extracellular matrix of the heart? We ask four questions about one protein and one organ, from a patient's blood down to a single bond. Each comes with what we have found so far and the papers behind it.",
- "areas": [
-  {
-   "id": "fibrosis",
-   "name": "Cardiac fibrosis and repair",
-   "question": "Why does one heart scar while another heals?",
-   "short": "How collagen is made, laid down and crosslinked after a heart injury.",
-   "body": [
-    "Collagen fills the gap when heart muscle dies, and it stops the wall from rupturing. The same collagen then makes the heart stiff, and stiffness leads to heart failure. This rebuilding of the mesh around heart cells is called extracellular matrix remodeling.",
-    "We follow collagen through the weeks after injury in mice, whose hearts scar, and in zebrafish data, where the heart grows back. Comparing the two shows where repair and scarring part ways."
-   ],
-   "findings": [
-    {
-     "text": "In injured mouse hearts, collagen climbs steeply and then holds steady as a stable scar. In zebrafish it breaks down early and returns toward its starting level.",
-     "n": 61
-    },
-    {
-     "text": "Free image software can measure scar tissue in stained heart sections. It agrees moderately to strongly with expert raters, and reads slightly high.",
-     "n": 62
-    },
-    {
-     "text": "Review: the proteases that switch on collagen's crosslinking enzymes, and why they matter in fibrosis.",
-     "n": 56
-    }
-   ],
-   "methods": [
-    "Mouse models of heart injury",
-    "Histology and image analysis",
-    "Matrix proteomics",
-    "Mathematical modelling"
-   ],
-   "papers": [
-    61,
-    62,
-    56,
-    51,
-    48,
-    36
-   ],
+ "names": {
+  "fibrosis": "fibrosis",
+  "modifications": "ptm",
+  "structure": "structure",
+  "biomarkers": "biomarkers"
+ },
+ "areas": {
+  "fibrosis": {
    "duo": {
     "title": "One heart scars. Another heals.",
     "text": "After an injury, collagen in a mouse heart climbs and stays. In a zebrafish it breaks down early and returns toward its starting level.",
@@ -87,14 +56,46 @@
       "name": "Seen across",
       "note": "The view behind the rings and the recording above",
       "alt": "Ultrasound scan of a mouse heart cut across: a dark round chamber inside its wall, with a millimetre ruler at the side",
-      "marks": [["Front wall", 49.5, 22], ["Chamber", 49.5, 39], ["Back wall", 49.5, 57]]
+      "marks": [
+       [
+        "Front wall",
+        49.5,
+        22
+       ],
+       [
+        "Chamber",
+        49.5,
+        39
+       ],
+       [
+        "Back wall",
+        49.5,
+        57
+       ]
+      ]
      },
      {
       "pic": "fig/scan-along",
       "name": "Seen lengthwise",
       "note": "The chamber as a long oval, with the tip of the heart at the left",
       "alt": "Ultrasound scan of a mouse heart cut lengthwise: a long dark chamber that closes at the tip of the heart on the left, with a millimetre ruler at the side",
-      "marks": [["Front wall", 38, 23], ["Chamber", 36, 38.5], ["Back wall", 31, 52]]
+      "marks": [
+       [
+        "Front wall",
+        38,
+        23
+       ],
+       [
+        "Chamber",
+        36,
+        38.5
+       ],
+       [
+        "Back wall",
+        31,
+        52
+       ]
+      ]
      }
     ]
    },
@@ -167,43 +168,7 @@
     }
    ]
   },
-  {
-   "id": "ptm",
-   "name": "Collagen modification mapping",
-   "question": "Which sites on collagen change, and by how much?",
-   "short": "Finding every hydroxyl group and sugar that enzymes add to collagen.",
-   "body": [
-    "Enzymes add hydroxyl groups and sugars to collagen at exact positions. These marks affect how collagen folds, crosslinks and meets cells, but they make its peptides hard to read.",
-    "We built our own mass spectrometry workflow to locate these sites and measure how often they are modified, then used it across hearts, arteries, glands and species."
-   ],
-   "findings": [
-    {
-     "text": "The first site-by-site map of collagen modifications in the zebrafish heart: 36 collagen chains, 19 of them reported for the first time.",
-     "n": 35
-    },
-    {
-     "text": "In the human adrenal gland, the outer and inner layers carry the same kinds of collagen mark. How often some sites are marked seems to vary between them.",
-     "n": 57
-    },
-    {
-     "text": "Near-identical collagen peptides often leave the chromatography column together, so some sites cannot be told apart with current methods.",
-     "n": 59
-    }
-   ],
-   "methods": [
-    "High-resolution LC-MS/MS",
-    "PTM-aware database searching",
-    "Site occupancy measurement",
-    "Reanalysis of public datasets"
-   ],
-   "papers": [
-    35,
-    57,
-    59,
-    58,
-    46,
-    37
-   ],
+  "ptm": {
    "figures": [
     {
      "id": "made",
@@ -227,40 +192,7 @@
     }
    ]
   },
-  {
-   "id": "structure",
-   "name": "Collagen structure and chemistry",
-   "question": "What holds the triple helix together?",
-   "short": "Quantum chemistry of the helix, and of the enzymes that modify it.",
-   "body": [
-    "Collagen is three strands wound into one rope. A single added oxygen on proline does much to keep that rope stable.",
-    "With Dr. Bhaskar Mondal's group, we use quantum chemistry to explain why, and compare the enzymes that place these marks."
-   ],
-   "findings": [
-    {
-     "text": "Adding a hydroxyl group to proline tilts its ring into the shape the helix prefers, and strengthens the weak electronic contacts that steady the strand.",
-     "n": 50
-    },
-    {
-     "text": "A side-by-side look at the three lysyl hydroxylases and the enzymes that add collagen's sugars, down to their active sites.",
-     "n": 60
-    },
-    {
-     "text": "Review: how one modification, 4-hydroxyproline, underpins the whole triple helix.",
-     "n": 55
-    }
-   ],
-   "methods": [
-    "Density functional theory",
-    "Structural comparison of enzymes",
-    "Molecular modelling"
-   ],
-   "papers": [
-    50,
-    60,
-    55,
-    52
-   ],
+  "structure": {
    "figures": [
     {
      "id": "enzymes",
@@ -282,43 +214,7 @@
     }
    ]
   },
-  {
-   "id": "biomarkers",
-   "name": "Biomarkers of heart failure",
-   "question": "What in the blood gives a failing heart away?",
-   "short": "Proteins and lipids in patient plasma that mark specific heart diseases.",
-   "body": [
-    "Today's tests are not specific enough for dilated cardiomyopathy or cardiorenal syndrome.",
-    "Working with clinicians and Indian patient cohorts, we measure proteins and lipids in plasma and test which ones set these patients apart."
-   ],
-   "findings": [
-    {
-     "text": "In a study of 360 people, eight lipids and two proteins, beta-2-microglobulin and tetranectin, together separated dilated cardiomyopathy from controls with an AUC of 0.99. The standard marker, NT-proBNP, reached 0.96.",
-     "n": 54
-    },
-    {
-     "text": "In an Indian cohort, acute cardiorenal syndrome stood out as a condition of its own, distinct from heart failure or kidney injury alone.",
-     "n": 53
-    },
-    {
-     "text": "Protein signatures in blood that point to infection in people with acutely worsening cirrhosis, tested across 391 patients.",
-     "n": 49
-    }
-   ],
-   "methods": [
-    "Plasma proteomics and lipidomics",
-    "Machine learning",
-    "ELISA validation",
-    "Patient cohorts"
-   ],
-   "papers": [
-    54,
-    53,
-    49,
-    41,
-    38,
-    34
-   ],
+  "biomarkers": {
    "figures": [
     {
      "id": "study",
@@ -350,36 +246,5 @@
     }
    ]
   }
- ],
- "picks": [
-  {
-   "n": 61,
-   "text": "The timing of collagen separates a heart that scars from one that recovers"
-  },
-  {
-   "n": 57,
-   "text": "Reading the collagen marks in two layers of one human gland"
-  },
-  {
-   "n": 50,
-   "text": "One added oxygen on proline steadies the whole collagen helix"
-  },
-  {
-   "n": 54,
-   "text": "Eight lipids and two proteins in blood mark dilated cardiomyopathy"
-  }
- ],
- "why": {
-  "title": "Why we study this",
-  "body": [
-   "Heart disease and diabetes have reached epidemic proportions in India, and treating them weighs on families, hospitals and working people alike. Coronary artery disease can leave the heart scarred, and that scarring can end in heart failure.",
-   "It is still hard to say how these diseases begin, or which signs predict their course."
-  ],
-  "aims": [
-   "How heart cells change, and how the extracellular matrix around them is remodeled, as fibrosis sets in",
-   "What drives cardiac fibrosis, step by step",
-   "Which new biomarkers show heart failure getting worse"
-  ],
-  "approach": "We measure proteins and small molecules side by side. Proteomics shows which proteins change, how they are modified and what they bind. Metabolomics shows how the heart's chemistry is rewired. Together they can give a panel of blood markers that predicts disease better than any single one, and that panel has to be tested in Indian patients."
  }
 }

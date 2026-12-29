@@ -1,0 +1,142 @@
+# PEOPLE
+# Everyone in the lab, in the order of the People page. Dr. Basak's own entry is in lab.yml.
+#
+# To add someone: copy one person below with all their lines, paste them above the line that says Alumni, and change the words.
+# Only "name" and "role" are needed.
+#
+# When someone leaves: add these two lines to their entry. They move to Alumni by themselves.
+#
+#     left: 2027
+#     now: Postdoc at the University of Oxford
+#
+#   photo            the name of a photo you uploaded to the photos folder. It is cropped round the face by itself.
+#   area             fibrosis, modifications, structure or biomarkers
+#   name in papers   how the name is printed in papers, such as Roy A. It links the person to their papers.
+#   was              for alumni: what to write in place of the role and the years
+
+- name: Shubham Saha
+  role: PhD scholar
+  since: 2021
+  works on: Plasma proteomics of dilated cardiomyopathy
+  area: biomarkers
+  studied: BSc in Zoology, University of Calcutta. MSc in Human Genetics, Central University of Punjab
+  name in papers: Saha S
+
+- name: Sanchari Chakraborty
+  role: PhD scholar
+  since: 2022
+  works on: The matrix left behind after a heart attack
+  area: fibrosis
+  studied: BSc and MSc in Zoology, University of Calcutta
+  name in papers: Chakraborty S
+
+- name: Antara Roy
+  role: PhD scholar
+  since: 2022
+  works on: The mechanisms behind cardiac fibrosis
+  area: fibrosis
+  studied: BSc and MSc in Physiology, University of Calcutta
+  outside the lab: new places, music, photography, yoga and dance
+  name in papers: Roy A
+
+- name: Abhi Dutta
+  role: PhD scholar
+  since: 2022
+  works on: The biology of cardiorenal syndrome
+  area: biomarkers
+  studied: BSc and MSc in Zoology, University of Calcutta
+  name in papers: Dutta A
+
+- name: Swapnila Pramanik
+  role: PhD scholar
+  since: 2023
+  works on: Collagen prolyl hydroxylation in cardiovascular disease
+  area: modifications
+  studied: BSc, University of Calcutta. MSc in Applied Microbiology, Banaras Hindu University
+  co-supervisor: Dr. Dilip Kumar, Ashoka University
+
+- name: Yanjan Sharma
+  role: PhD scholar
+  since: 2024
+  works on: The pathways that drive cardiac hypertrophy
+  area: fibrosis
+  studied: BSc in Life Sciences, Government College Karsog. MSc in Zoology, Himachal Pradesh University
+  outside the lab: music, nature and wildlife photography
+
+- name: Manisha Joshi
+  role: MTech-PhD scholar
+  since: 2024
+  works on: Quantum mechanics of collagen stability
+  area: structure
+  studied: MSc in Microbiology, G. B. Pant University
+  co-supervisor: Dr. Bhaskar Mondal, IIT Mandi
+  outside the lab: novels and dance
+
+- name: Diksha
+  role: MTech-PhD scholar
+  since: 2024
+  works on: Sex differences in myocardial fibrosis
+  area: fibrosis
+  studied: BSc in Zoology, Himachal Pradesh University. MSc in Zoology, Punjabi University
+  outside the lab: new places, and stories from old people
+
+- name: Zeba Khan
+  role: PhD scholar
+  since: 2026
+  works on: The structure of lysyl oxidase, which crosslinks collagen
+  area: structure
+  studied: BSc in Biosciences, Jamia Millia Islamia. MSc in Biomedical Sciences, University of Delhi
+  co-supervisor: Dr. Dilip Kumar, Ashoka University
+  outside the lab: painting and dance
+
+- name: Sumit Kumar Chaudhary
+  role: PhD scholar
+  since: 2026
+  works on: Fibrosis in heart failure with preserved ejection fraction
+  area: fibrosis
+  studied: Bachelor's in Medical Laboratory Technology. MSc in Molecular and Human Genetics, Banaras Hindu University
+  outside the lab: sketching and travel
+
+- name: Uthamkumar M
+  role: Dual-degree student
+  since: 2024
+  works on: When and where collagen genes switch on in heart failure
+  area: fibrosis
+  studied: Bioengineering, IIT Mandi
+  outside the lab: digital art and new technology
+
+- name: Deepak Kumar
+  role: Lab manager
+  works on: Keeps the lab running and supports animal research
+  outside the lab: photography and travel
+
+# --- Alumni: everyone with a "left" or a "was" line ---
+
+- name: Dr. Ashutosh Joshi
+  was: MTech and PhD, joint with Dr. Bhaskar Mondal
+  now: Finishing papers with the lab
+  area: structure
+  name in papers: Joshi A
+
+- name: Ayush Nigam
+  was: BTech-MTech, Bioengineering
+  now: PhD at the International Max Planck Research School, Tübingen
+  area: modifications
+  name in papers: Nigam A
+
+- name: Aritra Biswas
+  was: MTech, 2024 to 2025
+
+- name: Hiya Jain
+  was: BTech, Bioengineering, 2023 to 2024
+  now: IIM Ahmedabad
+
+- name: Nagendra Patel
+  was: MTech, Biotechnology, 2023 to 2024
+
+- name: Shriya Srivastava
+  was: 2020 to 2021
+  now: PhD student, Weizmann Institute of Science
+
+- name: Anik Biswas
+  was: 2020 to 2021

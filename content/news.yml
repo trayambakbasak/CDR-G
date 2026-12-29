@@ -1,0 +1,178 @@
+# NEWS
+# Shown on the News page. The newest item stands first.
+#
+# To add one: copy the first item below with all its lines, paste it above itself, and change the words.
+# Only "date" and "text" are needed. Leave out any other line you don't need.
+#
+#   date        2027, or 14 March 2027
+#   text        one or two sentences. The names of lab members become links by themselves.
+#   photo       the name of a photo you uploaded to the photos folder, such as award.jpg
+#   link        a web address, or the DOI of a paper
+#   link text   the words of the link. For a paper of ours, the journal is filled in by itself.
+#   event       the title of an event in events.yml, to link to its photos
+#   home page   yes, to show it on the home page too. The newest three with a "yes" are shown.
+#   faces       whose portraits to show. Normally these are the people named in the text.
+
+- date: 2026
+  text: We help link parasites to gut injury, inflammation and deaths in severe liver disease.
+  link: https://doi.org/10.1016/j.isci.2026.118594
+
+- date: 2026
+  text: We help test a free way to measure scarring in heart tissue, with the software ImageJ.
+  link: https://doi.org/10.1016/j.ihj.2026.11.525
+
+- date: 2026
+  text: Sheela Yadav and Sanchari Chakraborty show how the timing of collagen decides between a lasting scar and recovery.
+  faces: Sheela Yadav, Sanchari Chakraborty
+  link: https://doi.org/10.1152/ajpcell.90195.2026
+  home page: yes
+
+- date: 2026
+  text: Dr. Ashutosh Joshi has completed a PhD on the structure of collagen.
+  photo: small-defence.webp
+  event: Ashutosh's thesis defence
+
+- date: 2026
+  text: We compare the structures of the lysyl hydroxylases, enzymes that modify collagen, to understand how they work.
+  link: https://doi.org/10.1016/j.jbc.2026.113259
+
+- date: 2026
+  text: The group goes to ISHR 2026, the meeting of the International Society for Heart Research, Indian Section, in New Delhi.
+  photo: small-ishr.webp
+  event: ISHR 2026
+
+- date: 2026
+  text: Ayush Nigam shows why some collagen peptides cannot be told apart in a mass spectrometer.
+  link: https://doi.org/10.1016/j.bbapap.2026.141157
+
+- date: 2026
+  text: We help show that one enzyme, prolyl-3-hydroxylase 1, is central to how collagen is made and modified.
+  link: https://doi.org/10.1016/j.jbc.2026.111422
+
+- date: 2026
+  text: Ayush Nigam and Ashutosh Joshi report that two layers of one human gland carry different amounts of the same collagen marks.
+  link: https://doi.org/10.1021/acs.biochem.6c00162
+  second link: https://biopatrika.com/academia/researcher-spotlight/intra-tissue-specific-collagenome-ptm-heterogeneity/
+  second link text: Read their interview in BioPatrika
+
+- date: 2026
+  text: Ayush Nigam is off to a PhD at the International Max Planck Research School in Tübingen.
+
+- date: 2026
+  text: A new Springer book, Extracellular Matrix in Disease and Tissue Engineering, edited by Trayambak Basak and Nagaraj Balasubramanian.
+  photo: springer-book
+  link: https://link.springer.com/book/9783032226174
+  link text: See the book
+  home page: yes
+
+- date: 2026
+  text: Ashutosh Joshi writes a chapter in that book, on studying collagen's structure and stability with quantum chemistry.
+  link: https://link.springer.com/book/9783032226174
+  link text: Biology of Extracellular Matrix series
+
+- date: 2026
+  text: Ashutosh Joshi, Abhi Dutta and Antara Roy review the proteases that control how collagen is crosslinked.
+  link: https://doi.org/10.1111/febs.70418
+
+- date: 2026
+  text: Ashutosh Joshi reviews how one modification, 4-hydroxyproline, underpins the collagen triple helix.
+  link: https://doi.org/10.1042/BCJ20253467
+
+- date: 2025
+  text: Shubham Saha finds a set of proteins and lipids in blood that marks dilated cardiomyopathy.
+  link: https://doi.org/10.1152/ajpheart.00463.2025
+
+- date: 2025
+  text: Abhi Dutta describes an Indian patient cohort with cardiorenal syndrome.
+  link: https://doi.org/10.14814/phy2.70714
+
+- date: 2025
+  text: Shubham Saha co-writes a book chapter on apolipoproteins and cardiovascular diseases.
+  link: https://www.sciencedirect.com/science/article/abs/pii/B9780443191169000324
+  link text: Lipid Analysis in Biology, Health and Disease
+
+- date: 2025
+  text: Our commentary on the enzymes that put sugars on collagen appears in Nature Communications.
+  link: https://doi.org/10.1038/s41467-025-62768-w
+  home page: yes
+
+- date: 2025
+  text: Ayush Nigam is selected to speak on collagen across mouse tissues at the American Society for Matrix Biology meeting in Baltimore.
+
+- date: 2025
+  text: Sanchari Chakraborty reviews the part each collagen plays in a scarred heart.
+  link: https://doi.org/10.1152/ajpcell.01043.2024
+
+- date: 2025
+  text: Ashutosh Joshi uses quantum chemistry to explain how one hydroxyl group steadies the collagen triple helix.
+  link: https://doi.org/10.1016/j.isci.2025.112393
+
+- date: 2025
+  text: Ashutosh Joshi wins the Carl Storm International Diversity Award to attend the Collagen Gordon Research Conference.
+
+- date: 2025
+  text: We help find proteins that flag infection in people whose cirrhosis suddenly worsens.
+  link: https://doi.org/10.1016/j.cgh.2025.01.005
+
+- date: 2025
+  text: Abhi Dutta traces how fibrosis links a failing heart to failing kidneys.
+  link: https://doi.org/10.1093/ndt/gfaf009
+  second link: https://biopatrika.com/academia/researcher-spotlight/cardiorenal-fibrosis-hallmark-pathology-of-cardiorenal-failure-in-crs/
+  second link text: Read the interview in BioPatrika
+
+- date: 2025
+  text: Trayambak Basak talks to TheMeshwork about collagen, proteomics and matrix biology in India.
+  link: https://themeshwork2020.wixsite.com/info/ecm-initiavites
+  link text: Read the interview
+
+- date: 2025
+  text: The group organises the Matrix Biology Research Convergence, two days of talks on the extracellular matrix.
+  photo: small-matrix.webp
+  event: Matrix Biology Research Convergence
+
+- date: 2024
+  text: Ayush Nigam wins best poster and gives a selected talk at the Proteomics Society, India conference in Pune.
+
+- date: 2024
+  text: We look at how proteomics finds which proteins interact.
+  link: https://doi.org/10.1007/s42485-024-00167-3
+
+- date: 2024
+  text: Ashutosh Joshi and Ayush Nigam launch ColPTMScape, an open database of the modifications on collagen, tissue by tissue.
+  link: https://doi.org/10.1016/j.mbplus.2024.100144
+
+- date: 2024
+  text: Trayambak Basak co-edits a second collection of papers on how fibrosis drives disease.
+  link: https://doi.org/10.3389/fmolb.2024.1356591
+
+- date: 2023
+  text: We help map how the small protein ubiquitin tags a cell's chaperones in models of Huntington's disease.
+  link: https://doi.org/10.1007/s10571-023-01446-1
+
+- date: 2023
+  text: We help follow two proteins in the urine of children with nephrotic syndrome, over the course of the disease.
+  link: https://doi.org/10.4103/1319-2442.390998
+
+- date: 2023
+  text: Trayambak Basak co-edits a collection of papers on how fibrosis drives disease.
+  link: https://doi.org/10.3389/fmolb.2023.1278388
+
+- date: 2023
+  text: Shubham Saha and Abhi Dutta review how lipids change in dilated cardiomyopathy, and which could serve as biomarkers.
+  link: https://doi.org/10.1016/j.jacasi.2023.06.001
+
+- date: 2023
+  text: Shubham Saha asks whether clinical proteomics can find new biomarkers for dilated cardiomyopathy.
+  link: https://doi.org/10.1007/s42485-023-00110-y
+
+- date: 2023
+  text: We review the markers in blood that point to scarring in the heart.
+  link: https://doi.org/10.4103/jpcs.jpcs_19_23
+
+- date: 2023
+  text: Abhi Dutta and Shubham Saha review acute cardiorenal syndrome, and why it needs new biomarkers.
+  link: https://doi.org/10.3389/fphar.2023.1152055
+
+- date: 2023
+  text: We report how the modifications on collagen change as new tissue builds up inside a stented artery.
+  link: https://doi.org/10.1016/j.jprot.2023.104842

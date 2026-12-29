@@ -127,3 +127,5 @@ p.from.from.from{margin-top:1.3rem;max-width:38em;font-size:.78rem;line-height:1
 .next:is([href^=peo],[href^=res]){overflow:visible;clip-path:inset(-5rem 0 0 0);z-index:1}.next:is([href^=peo],[href^=res]) img{top:-3.6rem}}
 /* where a picture comes from: one quiet line that is itself the link */
 .fig .src a,.pl-3 figcaption a,.seqmap figcaption a{color:inherit;font-weight:400;text-decoration:none}:is(.fig .src,.pl-3 figcaption,.seqmap figcaption) a:hover{text-decoration:underline;text-decoration-thickness:1px}
+/* the awards go on from the lab, on the same paper */
+.crew:has(+.prizes){padding-bottom:3.5rem}.prizes{background:var(--paper);padding-top:1rem;padding-bottom:5.5rem}.prizes h2{font-size:clamp(2rem,3.2vw,2.9rem)}.prizes b{font-weight:650;font-size:1.12rem}.prizes b+p,.prizes p+p{margin-top:.25rem;color:var(--soft)}.prizes a{color:var(--link)}.prizes .by{justify-content:center}.prizes .by .ph{width:4.6rem}.prizes .by .ph:nth-last-child(2):first-child,.prizes .by .ph+.ph{width:3.5rem}

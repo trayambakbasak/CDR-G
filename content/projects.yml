@@ -1,0 +1,53 @@
+# PROJECTS AND FUNDING
+# Shown under Funding on the Research page, gathered by funder.
+#
+# To add one: copy an item below with all its lines, paste it above the first one, and change the words.
+# Only "title" and "funder" are needed.
+#
+#   title     the name of the project or the grant
+#   funder    ANRF, DBT, DST, ICMR or IIT Mandi. For any other, write its full name.
+#   years     2026 to 2029
+#   status    ongoing, completed or infrastructure. A project whose last year has passed is completed by itself.
+#   about     one or two sentences on what it is for
+#   photo     the name of a photo you uploaded to the photos folder
+#   link      a web address
+#   logo      for a new funder: the name of its logo, uploaded to the photos folder
+
+- title: Advanced Research Grant
+  funder: ANRF
+  years: 2026 to 2029
+  status: ongoing
+
+- title: Core Research Grant
+  funder: ANRF
+  years: 2023 to 2026
+  status: completed
+
+- title: Research project
+  funder: DBT
+  years: 2024 to 2027
+  status: ongoing
+
+- title: Research project
+  funder: DBT
+  years: 2026 to 2029
+  status: ongoing
+
+- title: Research project
+  funder: DBT
+  years: 2027 to 2032
+  status: ongoing
+
+- title: Research project
+  funder: ICMR
+  years: 2021 to 2025
+  status: completed
+
+- title: Seed grant
+  funder: IIT Mandi
+  years: 2021 to 2023
+  status: completed
+
+- title: DST-FIST, for the School of Biosciences and Bioengineering
+  funder: DST
+  status: infrastructure

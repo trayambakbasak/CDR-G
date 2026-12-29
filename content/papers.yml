@@ -1,0 +1,319 @@
+# PAPERS
+# Shown on the Publications page, by year, and on the pages of the people and research areas they belong to.
+#
+# To add a paper: write only these two lines above the first one, with the DOI of the paper.
+#
+#   - doi: 10.1016/j.example.2027.01.001
+#     area: fibrosis
+#
+# Its title, authors, journal, year and number are filled in here by themselves, a minute after you save. Correct them if you like.
+#
+#   area            fibrosis, modifications, structure or biomarkers, or collaboration for work led by others
+#   corresponding   yes, if Dr. Basak is a corresponding author. The paper then carries a star.
+#
+# A book chapter or a conference abstract has no number. Copy one from the end of this file.
+
+- doi: 10.1016/j.isci.2026.118594
+  title: Parasite-host interactions link gut barrier injury, inflammation and mortality in acute decompensation and ACLF
+  authors: Singh S, Nadda R, Garg P, Kaur P, Maurya V, Basak T, Duseja A, Taneja S, Khurana S, Mewara A, Verma N
+  journal: iScience
+  year: 2026
+  number: 63
+  area: collaboration
+  corresponding: yes
+
+- doi: 10.1016/j.ihj.2026.11.525
+  title: "ImageJ-based collagen volume fraction measurement: A method for cardiac fibrosis assessment"
+  authors: Kumari S, Jain S, Seth S, Arava SK, Hote MP, Narang R, Ramakrishnan S, Yadav S, Ramkrishnan P, Behera C, Kumar S, Mani K, Sengupta S, Pillai B, Ray R, Basak T, Dagar S, Ojha V, Alam N
+  journal: Indian Heart Journal
+  year: 2026
+  number: 62
+  area: fibrosis
+
+- doi: 10.1152/ajpcell.90195.2026
+  title: Nonlinear dynamics of collagen turnover reveal distinct states of fibrosis and regeneration after cardiac injury
+  authors: Yadav S, Chakraborty S, Dutta A, Das M, Basak T
+  journal: American Journal of Physiology-Cell Physiology
+  year: 2026
+  number: 61
+  area: fibrosis
+  corresponding: yes
+
+- doi: 10.1016/j.jbc.2026.113259
+  title: Structural and mechanistic insights into the catalytic versatility of lysyl hydroxylases in collagen post-translational modifications
+  authors: Ghosh S, Pramanick S, Kumar D, Mondal B, Basak T
+  journal: Journal of Biological Chemistry
+  year: 2026
+  number: 60
+  area: structure
+  corresponding: yes
+
+- doi: 10.1016/j.bbapap.2026.141157
+  title: Co-eluting post-translational modification isoforms in collagen reveal fundamental challenge of LC–MS/MS site-specific analysis
+  authors: Nigam A, Basak T
+  journal: Biochimica et Biophysica Acta (BBA) - Proteins and Proteomics
+  year: 2026
+  number: 59
+  area: modifications
+  corresponding: yes
+
+- doi: 10.1016/j.jbc.2026.111422
+  title: Prolyl-3-hydroxylase 1 is a central regulator of collagen post-translational modifications and the collagen biosynthetic network
+  authors: Staab-Weijnitz CA, Merl-Pham J, Hennen E, Onursal C, Cabeza-Boeddinghaus N, Kandhari K, Stremlau M, Behr J, Hilgendorff A, Bächinger HP, Hauck SM, Vanacore R, Hansen KC, Basak T
+  journal: Journal of Biological Chemistry
+  year: 2026
+  number: 58
+  area: modifications
+
+- doi: 10.1021/acs.biochem.6c00162
+  title: Deciphering the Intratissue-Specific Collagen PTM Site-Specific Heterogeneity in Human Adrenal Extracellular Matrix
+  authors: Joshi A, Nigam A, Kremer JL, Lotfi CFP, Mondal B, Basak T
+  journal: Biochemistry
+  year: 2026
+  number: 57
+  area: modifications
+  corresponding: yes
+
+- doi: 10.1111/febs.70418
+  title: "Decoding ECM remodeling: proteases as gatekeepers of Lysyl oxidase family‐mediated crosslinking"
+  authors: Joshi A, Dutta A, Roy A, Mondal B, Basak T
+  journal: The FEBS Journal
+  year: 2026
+  number: 56
+  area: fibrosis
+  corresponding: yes
+
+- doi: 10.1042/BCJ20253467
+  title: "Molecular foundations of collagen triple helical assembly: the central role of prolyl-4-hydroxylation"
+  authors: Joshi A, Mondal B, Basak T
+  journal: Biochemical Journal
+  year: 2026
+  number: 55
+  area: structure
+  corresponding: yes
+
+- doi: 10.1152/ajpheart.00463.2025
+  title: A systems proteolipidomic approach identifies novel circulatory biomarkers for idiopathic dilated cardiomyopathy
+  authors: Saha S, Singh P, Dutta A, Raj A, Rathore M, Jindal D, Vaidya H, Kumari S, Negi PC, Sengupta S, Seth S, Basak T
+  journal: American Journal of Physiology-Heart and Circulatory Physiology
+  year: 2025
+  number: 54
+  area: biomarkers
+  corresponding: yes
+
+- doi: 10.14814/phy2.70714
+  title: "Distinct clinical characteristics of acute cardiorenal syndrome (CRS) patients: An Indian cohort study for novel biomarker discovery"
+  authors: Dutta A, Verma S, Athira CA, Bahl A, Kumar V, Mittal A, Basak T
+  journal: Physiological Reports
+  year: 2025
+  number: 53
+  area: biomarkers
+  corresponding: yes
+
+- doi: 10.1038/s41467-025-62768-w
+  title: Enzymatic craftsmanship in collagen glycosylation
+  authors: Ghosh S, Kumar D, Mondal B, Basak T
+  journal: Nature Communications
+  year: 2025
+  number: 52
+  area: structure
+  corresponding: yes
+
+- doi: 10.1152/ajpcell.01043.2024
+  title: "The theatrics of collagens in the myocardium: the supreme architect of the fibrotic heart"
+  authors: Chakraborty S, Dutta A, Roy A, Joshi A, Basak T
+  journal: American Journal of Physiology-Cell Physiology
+  year: 2025
+  number: 51
+  area: fibrosis
+  corresponding: yes
+
+- doi: 10.1016/j.isci.2025.112393
+  title: Decoding elegant interplay among different stereo-electronic effects due to the ancient prolyl-4-hydroxylation stabilizing collagenous helicity
+  authors: Joshi A, Basak T, Mondal B
+  journal: iScience
+  year: 2025
+  number: 50
+  area: structure
+  corresponding: yes
+
+- doi: 10.1016/j.cgh.2025.01.005
+  title: Proteomics-guided Biomarker Discovery, Validation, and Pathway Perturbation in Infection-related Acute Decompensation of Cirrhosis
+  authors: Garg P, Verma N, Valsan A, Sarohi V, Basak T, Gupta T, Kaur P, Ralmilay S, Singh S, De A, Premkumar M, Taneja S, Duseja A, Singh V, Bajaj JS
+  journal: Clinical Gastroenterology and Hepatology
+  year: 2025
+  number: 49
+  area: biomarkers
+
+- doi: 10.1093/ndt/gfaf009
+  title: "Tissue fibrosis in cardiorenal syndrome: crosstalk between heart and kidneys"
+  authors: Dutta A, Chakraborty S, Roy A, Mittal A, Basak T
+  journal: Nephrology Dialysis Transplantation
+  year: 2025
+  number: 48
+  area: fibrosis
+  corresponding: yes
+
+- doi: 10.1007/s42485-024-00167-3
+  title: "Deciphering protein conversations: a proteomic exploration of protein–protein interactions"
+  authors: Yadav AK, Basak T
+  journal: Journal of Proteins and Proteomics
+  year: 2024
+  number: 47
+  area: collaboration
+  corresponding: yes
+
+- doi: 10.1016/j.mbplus.2024.100144
+  title: "ColPTMScape: An open access knowledge base for tissue-specific collagen PTM maps"
+  authors: Joshi A, Nigam A, Narayan Mudgal L, Mondal B, Basak T
+  journal: Matrix Biology Plus
+  year: 2024
+  number: 46
+  area: modifications
+  corresponding: yes
+
+- doi: 10.3389/fmolb.2024.1356591
+  title: "Editorial: Volume II: fibrotic tissue remodeling as a driver of disease pathogenesis"
+  authors: Mitra A, Saraswati S, Basak T
+  journal: Frontiers in Molecular Biosciences
+  year: 2024
+  number: 45
+  area: fibrosis
+  corresponding: yes
+
+- doi: 10.1007/s10571-023-01446-1
+  title: Elucidation of Site-Specific Ubiquitination on Chaperones in Response to Mutant Huntingtin
+  authors: Panda P, Sarohi V, Basak T, Kasturi P
+  journal: Cellular and Molecular Neurobiology
+  year: 2023
+  number: 44
+  area: collaboration
+  corresponding: yes
+
+- doi: 10.4103/1319-2442.390998
+  title: Urinary Apolipoprotein A1 and Neutrophil Gelatinase-associated Lipocalin in Children with Idiopathic Nephrotic Syndrome
+  authors: Murugesan S, Saha A, Deepthi B, Kaur M, Basak T, Sengupta S, Batra V, Upadhyay AD
+  journal: Saudi Journal of Kidney Diseases and Transplantation
+  year: 2023
+  number: 43
+  area: biomarkers
+
+- doi: 10.3389/fmolb.2023.1278388
+  title: "Editorial: Fibrotic tissue remodeling as a driver of disease pathogenesis"
+  authors: Basak T, Saraswati S
+  journal: Frontiers in Molecular Biosciences
+  year: 2023
+  number: 42
+  area: fibrosis
+  corresponding: yes
+
+- doi: 10.1016/j.jacasi.2023.06.001
+  title: A Comprehensive Insight and Mechanistic Understanding of the Lipidomic Alterations Associated With DCM
+  authors: Saha S, Singh P, Dutta A, Vaidya H, Negi PC, Sengupta S, Seth S, Basak T
+  journal: "JACC: Asia"
+  year: 2023
+  number: 41
+  area: biomarkers
+  corresponding: yes
+
+- doi: 10.1007/s42485-023-00110-y
+  title: Will “CLINICAL PROTEOMICS” lead to the discovery of new biomarkers for dilated cardiomyopathy (DCM)?
+  authors: Saha S, Sarohi V, Basak T
+  journal: Journal of Proteins and Proteomics
+  year: 2023
+  number: 40
+  area: biomarkers
+  corresponding: yes
+
+- doi: 10.4103/jpcs.jpcs_19_23
+  title: A Narrative Review on Serum Biomarkers of Cardiac Fibrosis
+  authors: Kumari S, Sharma U, Jindal D, Basak T
+  journal: Journal of the Practice of Cardiovascular Sciences
+  year: 2023
+  number: 39
+  area: biomarkers
+
+- doi: 10.3389/fphar.2023.1152055
+  title: "A comprehensive review of acute cardio-renal syndrome: need for novel biomarkers"
+  authors: Dutta A, Saha S, Bahl A, Mittal A, Basak T
+  journal: Frontiers in Pharmacology
+  year: 2023
+  number: 38
+  area: biomarkers
+  corresponding: yes
+
+- doi: 10.1016/j.jprot.2023.104842
+  title: Perturbed post-translational modification (PTM) network atlas of collagen I during stent-induced neointima formation
+  authors: Sarohi V, Basak T
+  journal: Journal of Proteomics
+  year: 2023
+  number: 37
+  area: modifications
+  corresponding: yes
+
+- doi: 10.3389/fmolb.2022.1030226
+  title: "Exploring the cardiac ECM during fibrosis: A new era with next-gen proteomics"
+  authors: Sarohi V, Chakraborty S, Basak T
+  journal: Frontiers in Molecular Biosciences
+  year: 2022
+  number: 36
+  area: fibrosis
+  corresponding: yes
+
+- doi: 10.3389/fmolb.2022.892763
+  title: Comprehensive Mapping and Dynamics of Site-Specific Prolyl-Hydroxylation, Lysyl-Hydroxylation and Lysyl O-Glycosylation of Collagens Deposited in ECM During Zebrafish Heart Regeneration
+  authors: Sarohi V, Srivastava S, Basak T
+  journal: Frontiers in Molecular Biosciences
+  year: 2022
+  number: 35
+  area: modifications
+  corresponding: yes
+
+- doi: 10.3390/jcdd9060174
+  title: "A Comprehensive Outlook on Dilated Cardiomyopathy (DCM): State-Of-The-Art Developments with Special Emphasis on OMICS-Based Approaches"
+  authors: Sarohi V, Srivastava S, Basak T
+  journal: Journal of Cardiovascular Development and Disease
+  year: 2022
+  number: 34
+  area: biomarkers
+  corresponding: yes
+
+- doi: 10.1111/pim.12729
+  title: Purified Splenic amastigotes of Leishmania donovani‐Immunoproteomic approach for exploring Th1 stimulatory polyproteins
+  authors: Misra P, Tandon R, Basak T, Sengupta S, Dube A
+  journal: Parasite Immunology
+  year: 2020
+  number: 33
+  area: collaboration
+
+- type: book chapter
+  title: Mass spectrometry-based mapping of the ubiquitin chaperone code
+  authors: Nigam A, Bhunia PK, Basak T, Kasturi P
+  journal: Methods in Enzymology
+  details: volume 734, 2026
+
+- type: book chapter
+  title: Investigating collagen structure and stability at atomic and electronic scales using quantum chemistry
+  authors: Joshi A, Basak T, Mondal B
+  journal: Extracellular Matrix in Disease and Tissue Engineering
+  details: Springer, 2026
+
+- type: book chapter
+  title: Apolipoproteins and cardiovascular diseases
+  authors: Kaur A, Saha S, Ujjainiya R, Ray A, Basak T, Sengupta S
+  journal: Lipid Analysis in Biology, Health and Disease
+  details: Academic Press, 2025
+  link: https://www.sciencedirect.com/science/article/abs/pii/B9780443191169000324
+
+- type: book chapter
+  title: Proteomics
+  authors: Varshney S, Basak T, Dutta M, Sengupta S
+  journal: Mass Spectrometry in Chemical Biology
+  details: Royal Society of Chemistry, 2017
+
+- type: abstract
+  title: "Proteomics uncovers the mystery of infection and sterile inflammation in acute-on-chronic liver failure patients: a prospective study"
+  authors: Garg P, Verma N, Valsan AK, Sarohi V, Sharma M, Basak T, Kaur P, De A, Premkumar M, Taneja S, Duseja A, Singh V
+  journal: Journal of Clinical and Experimental Hepatology
+  details: volume 12, S7 to S8, 2022
+  link: https://doi.org/10.1016/j.jceh.2022.07.016

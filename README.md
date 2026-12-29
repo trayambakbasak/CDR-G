@@ -2,71 +2,143 @@
 
 The website of Dr. Trayambak Basak's research group at IIT Mandi: https://trayambakbasak.github.io/CDR-G/
 
-Every change to the `main` branch is built and published by itself in a few minutes. Nothing needs to be installed to edit the text.
+This page explains how to change it. You need a web browser and your GitHub account. You don't need to know any code.
 
-## Change something
+## Change the website in three steps
 
-Open the file on GitHub, press the pencil, edit, and commit.
+1. **Open** what you want to change, from the table below. It opens as a page of plain text.
+2. **Edit** the words. To add something, copy an item that is already there, paste it above, and change the words.
+3. **Save** with the green **Commit changes...** button at the top right, then press **Commit changes** once more.
 
-| To change | Edit |
-|-----------|------|
-| A news item | `content/news.json`, newest first |
-| A paper | `content/papers.json`: add it once and it reaches the list, its area, its authors and the filters |
-| An event with photos | `content/life.json`, and the photos (see below) |
-| A person | `content/people.json`, and a photo named by their id |
-| Research text, findings, figures | `content/research.json` |
-| The group's email, everywhere on the site | `email` in `content/lab.json` |
-| Address, map, funding, courses, how to join | `content/lab.json` |
-| Credits under the pictures | `content/art.json` and `content/credits.json` |
-| Citation numbers | nothing, they update themselves (see below) |
+The website updates by itself in two or three minutes.
 
-If a change does not appear, open the **Actions** tab: a red mark means the edited file has a mistake, usually a missing comma or quote.
+| What | Open this |
+|------|-----------|
+| News | [news.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/news.yml) |
+| Awards | [awards.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/awards.yml) |
+| Projects and funding | [projects.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/projects.yml) |
+| Papers | [papers.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/papers.yml) |
+| People and alumni | [people.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/people.yml) |
+| Events, with photos | [events.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/events.yml) |
+| Dr. Basak's posts and duties, contact, joining, courses | [lab.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/lab.yml) |
+| The words on the Research page | [research.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/research.yml) |
+| **Add photos** | [Upload to the photos folder](https://github.com/trayambakbasak/CDR-G/upload/main/photos) |
 
-## See it on your own computer
+Each file begins with a short note on what you can write in it.
 
-Install [Bun](https://bun.sh), then:
+## Add a news item
 
+Open [news.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/news.yml). Click the copy button on this box, paste it above the first item, and change the words:
+
+```yaml
+- date: 2027
+  text: Asha Rao wins the best poster prize at the annual meeting in Chennai.
+  photo: poster-prize.jpg
+  link: https://www.example.org/meeting
+  home page: yes
 ```
-bun install
-bun build.ts
+
+Only `date` and `text` are needed. Delete the lines you don't want. With `home page: yes` it is also shown on the home page, which holds the newest three.
+
+## Add a photo
+
+1. Open the [photos folder](https://github.com/trayambakbasak/CDR-G/upload/main/photos), drag the photo in, and press **Commit changes**. Photos straight from a phone are fine.
+2. Write its name in the item it belongs to, such as `photo: poster-prize.jpg`.
+
+The photo is turned upright, made the right size, and put in place by itself.
+
+## Add an award
+
+Open [awards.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/awards.yml) and paste this above the first item:
+
+```yaml
+- year: 2027
+  award: Best poster, annual meeting, Chennai
+  who: Asha Rao
+  photo: poster-prize.jpg
 ```
 
-Open `dist/index.html`. `bun tools/check.ts` reads every page like a visitor, on a phone, a tablet and a laptop, and says what is wrong. It needs Google Chrome.
+Leave out `who` for an award of Dr. Basak's. It then goes under Honours.
 
-## Light and dark
+## Add a project
 
-The switch in the menu turns the site dark. Until a reader uses it, the site follows their device. `styles/atlas/style.css` gives every ground and ink a name; `styles/atlas/night.css` holds their night values and the two rules that keep the colours together. A picture printed in dark ink has a dark copy, `name-dark`, made by `bun tools/dark.ts`. Figures from papers stay as published, on white. After a change, run `bun tools/check.ts --dark` as well.
+Open [projects.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/projects.yml) and paste this above the first item:
 
-## Citation numbers
+```yaml
+- title: How collagen stiffens the diabetic heart
+  funder: DBT
+  years: 2027 to 2030
+  about: We follow collagen in diabetic hearts, from the first weeks to heart failure.
+```
 
-Every Monday and Thursday GitHub reads the numbers from the public Google Scholar profile (`tools/cites.ts`). If they have changed, it saves them in `content/citations.json` and publishes the site. To do it at once, open **Actions**, choose **Citations**, and press **Run workflow**.
+For a funder that is not on the site yet, write its full name. Upload its logo to the photos folder and add a line such as `logo: funder-logo.png`.
 
-If the page cannot be read, or a number looks wrong, the last good numbers stay with their own month. A red mark on **Citations** means they are two months old: copy the numbers into `content/citations.json` by hand, or see what the run says.
+## Add a paper
 
-## Figures from papers
+Open [papers.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/papers.yml) and paste this above the first item, with the DOI of the paper:
 
-The Research page shows figures from the group's own papers, exactly as published.
+```yaml
+- doi: 10.1038/s41586-021-03819-2
+  area: fibrosis
+```
 
-1. Save the figure as a PNG in `assets/plates/`, and add a line for it in `tools/figures.ts`
-2. Run `bun tools/figures.ts`
-3. Add it under `figures` in `content/research.json`, with its number, its paper and its licence (`lic`: `by`, `by-nc` or `by-nc-nd`; `by` if left out)
+The title, authors, journal and year are filled in by themselves. The area is `fibrosis`, `modifications`, `structure` or `biomarkers`, or `collaboration` for work led by others. If Dr. Basak is a corresponding author, add the line `corresponding: yes`.
 
-Use only a paper whose first page names a Creative Commons licence. One marked ND must be shown whole. For any other paper, ask the publisher first.
+## Add a person
 
-## Event photos
+Open [people.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/people.yml) and paste this above the line that says Alumni:
 
-`bun tools/photos.ts <folder>` makes the web copies for the Lab life page and removes camera and location data. Name each file as you call it in `content/life.json`, such as `defence-1.jpg`. Use only real photographs, and ask the people in them first.
+```yaml
+- name: Asha Rao
+  role: PhD scholar
+  since: 2027
+  works on: Collagen in the diabetic heart
+  area: fibrosis
+  studied: MSc in Biochemistry, University of Mysore
+  name in papers: Rao A
+  photo: asha-rao.jpg
+```
 
-## Photos of people
+A photo that looks at the camera, with some space around the head, works best.
 
-`bun tools/portraits.ts <folder>` turns ordinary photos into the matching set. Name each file by the person's id, such as `antara-roy.jpg`. It needs a Mac.
+## When someone leaves
 
-If hair looks rough at the edge, use the three-step way described at the top of `tools/portraits.ts`: it lets a stronger free program draw the outline, on your own computer. Never patch a cut-out by hand: if a group photo does not cut cleanly, show the whole photo.
+Open [people.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/people.yml) and add two lines to their entry. They move to the alumni by themselves:
 
-## Keeping the site light
+```yaml
+left: 2031
+  now: Postdoc at the University of Oxford
+```
 
-The build makes every picture in several sizes and in two formats, and each screen takes the smallest one that is sharp enough. After adding or changing a picture, run `bun tools/quality.ts`: it finds the lightest file that still looks like the original, and saves the setting in `assets/quality.json`. A picture without a setting is served at a high one.
+## Add an event with photos
 
-## Whose pictures these are
+First upload the photos to the [photos folder](https://github.com/trayambakbasak/CDR-G/upload/main/photos). Then open [events.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/events.yml) and paste this above the first item:
 
-The old engravings are in the public domain, and the micrographs and paper figures keep their own licences. Each one is credited beside the picture and at the foot of every page. Photos of people belong to the group.
+```yaml
+- title: Lab trip to Prashar Lake
+  date: 12 March 2027
+  photos:
+    - lake-1.jpg: The group on the shore, with the temple behind them
+    - lake-2.jpg: Lunch on the grass
+```
+
+The words after each photo are for people who cannot see it. In a news item, the line `event: Lab trip to Prashar Lake` makes a link to these photos.
+
+## Change or remove something
+
+To change something, open the file, correct the words, and press **Commit changes**. To remove something, delete all its lines, from its dash to the next dash.
+
+## If the website does not change
+
+- **Wait three minutes and reload the page.**
+- **If something in the text cannot be shown**, the website stays as it was. GitHub sends you an email that names the line and says what to correct.
+- **To see how it is going**, open the [list of updates](https://github.com/trayambakbasak/CDR-G/actions/workflows/publish.yml). A green tick means it is on the website. A red cross means something needs to be corrected; click it to read what.
+- **To undo a change**, open the file, press **History**, and look at the version before. You can copy the old words back.
+
+You cannot break the website this way: until everything can be shown, the last good version stays.
+
+## Good to know
+
+- **Everything here is public**, including every photo you upload, also ones you delete later. Ask the people in a photo first. On an iPhone, press Options when you share a photo and turn off Location.
+- **The citation numbers update themselves**, twice a week, from Google Scholar.
+- **Figures, colours and layout** are in the code. See [CODE.md](CODE.md).

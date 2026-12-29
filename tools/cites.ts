@@ -1,9 +1,9 @@
-// bun tools/cites.ts   Reads the citation numbers from the public Google Scholar profile into content/citations.json.
+// bun tools/cites.ts   Reads the citation numbers from the public Google Scholar profile into src/data/citations.json.
 // GitHub runs it twice a week (.github/workflows/citations.yml). It writes only when a number or the month has changed. If the page cannot be read, or its numbers
 // cannot be right, the last good ones stay, still dated with their own month. It fails, and the run turns red, once that month is two months old.
 import { readFileSync, writeFileSync } from "node:fs";
 export type Cites = { url: string; read: string; total: number; h: number; i10: number; first: number; years: number[] };
-const root = new URL("../", import.meta.url).pathname, file = root + "content/citations.json";
+const root = new URL("../", import.meta.url).pathname, file = root + "src/data/citations.json";
 
 /** The numbers on a profile page. A year without citations has a label and no bar, so each bar goes to the year it stands over. */
 export const parse = (html: string, name: string): Omit<Cites, "url" | "read"> => {
@@ -28,10 +28,10 @@ export const age = (read: string, d: Date) => { const r = new Date(`1 ${read} UT
 export const text = (c: Cites) => JSON.stringify({ ...c, years: 0 }, null, 1).replace('"years": 0', `"years": [${c.years.join(", ")}]`) + "\n";
 
 if (import.meta.main) {
-  const old = readFileSync(file, "utf8"), had: Cites = JSON.parse(old), lab = JSON.parse(readFileSync(root + "content/lab.json", "utf8")), today = new Date();
+  const old = readFileSync(file, "utf8"), had: Cites = JSON.parse(old), lab = JSON.parse(readFileSync(root + "src/data/lab.json", "utf8")), today = new Date();
   try {
     const r = await fetch(had.url, { headers: { "user-agent": "citation-reader/1.0", "accept-language": "en" }, signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error(`Google Scholar answered ${r.status}`);
-    const now = parse(await r.text(), lab.pi.split(" ").at(-1)), wrong = doubt(now, had); if (wrong) throw new Error(`${wrong}; if that is right, change content/citations.json by hand once`);
+    const now = parse(await r.text(), lab.pi.split(" ").at(-1)), wrong = doubt(now, had); if (wrong) throw new Error(`${wrong}; if that is right, change src/data/citations.json by hand once`);
     const next = text({ url: had.url, read: month(today), ...now }); if (next !== old) writeFileSync(file, next);
     console.log(`${next === old ? "No change" : "Changed"}: ${now.total} citations, h-index ${now.h}, i10-index ${now.i10}, ${now.years.at(-1)} in ${now.first + now.years.length - 1}`);
   } catch (e: any) {

@@ -1,0 +1,46 @@
+# AWARDS
+# Dr. Basak's stand under Honours on the People page. Those of lab members stand under Awards, further down the same page.
+#
+# To add one: copy an item below with all its lines, paste it above the first one, and change the words.
+# Only "year" and "award" are needed.
+#
+#   year     2027
+#   award    the name of the award, and who gave it
+#   who      the winner. Without this line it is Dr. Basak's.
+#   photo    the name of a photo you uploaded to the photos folder, such as award.jpg (for lab members)
+#   link     a web address
+
+- year: 2025
+  award: Carl Storm International Diversity Award, for the Collagen Gordon Research Conference
+  who: Ashutosh Joshi
+
+- year: 2024
+  award: Best poster, Proteomics Society, India conference, Pune
+  who: Ayush Nigam
+
+- year: 2025
+  award: Invited talk, Collagen Gordon Research Conference
+
+- year: 2019
+  award: Selected talk, Basement Membrane Workshop, American Society for Matrix Biology
+
+- year: 2019
+  award: Selected talk, Southern Society for Clinical Investigation Young Investigator Forum, New Orleans
+
+- year: 2017
+  award: Best poster, UAB-Vanderbilt Nephrology Retreat, Chattanooga
+
+- year: 2016
+  award: ASBMB postdoctoral travel award
+
+- year: 2015
+  award: Best oral presentation, International Society for Heart Research, Indian Section
+
+- year: 2014
+  award: N. S. Dhalla award for best young investigator, International Academy of Cardiovascular Research
+
+- year: 2013
+  award: CSIR Senior Research Fellowship
+
+- year: 2001
+  award: Jagadis Bose National Science Talent Search scholarship

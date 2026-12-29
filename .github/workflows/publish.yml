@@ -1,11 +1,12 @@
-# Builds the site and publishes it to GitHub Pages every time main changes.
+# Builds the site and publishes it to GitHub Pages every time something changes. If what was written cannot be shown, the site stays as it was,
+# and whoever made the change gets a message that says which line to correct.
 name: Publish
 on:
   push:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -16,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: "1.4.5"
@@ -24,8 +27,29 @@ jobs:
       - uses: actions/cache@v6
         with:
           path: .cache
-          key: pictures-${{ hashFiles('assets/**', 'build.ts', 'src/engine.ts') }}
+          key: pictures-${{ hashFiles('assets/**', 'photos/**', 'build.ts', 'src/*.ts') }}
           restore-keys: pictures-
+      - name: Look over what was written, complete new papers, tidy new photos
+        run: bun tools/look-over.ts --tidy
+      - name: Keep what was completed and tidied
+        if: success() || failure()
+        run: |
+          git add content photos
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "New papers completed, new photos tidied"
+          git pull --rebase && git push || { git rebase --abort || true; echo "Someone is editing the same file; the next change will do this again."; }
+      - name: Tell whoever made the change what to look at
+        if: (success() || failure()) && github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WHO: ${{ github.actor }}
+        run: |
+          if [ ! -f message.md ]; then exit 0; fi
+          case "$WHO" in *"[bot]") exit 0;; esac
+          { echo "@$WHO"; echo; cat message.md; } > to-send.md
+          gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/comments" -F body=@to-send.md --silent
       - run: bun build.ts --launch --url https://trayambakbasak.github.io/CDR-G/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

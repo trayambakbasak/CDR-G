@@ -1,0 +1,50 @@
+# EVENTS WITH PHOTOS
+# Shown on the Lab life page, in this order.
+#
+# First upload the photos to the photos folder. Then copy an event below with all its lines, paste it above the first one, and change the words.
+# Only "title" and "photos" are needed.
+#
+#   photos    one photo a line, with a dash. After a colon you can say what is in it, for people who cannot see it.
+#   stacked   two photos to stand one above the other. Normally this is worked out by itself.
+
+- title: Ashutosh's thesis defence
+  date: 5 June 2026
+  photos:
+    - defence-4.webp: The speaker explains at the table, hands raised, in front of a slide on peptide bond shapes and quantum chemistry methods
+    - defence-3.webp: A bouquet is handed to the new doctor, who wears a congratulations sash
+    - defence-1.webp: A handmade black graduation cap is lowered onto a laughing graduate under a tree, with friends watching
+    - defence-2.webp: "A thesis defence in a meeting room: the speaker at the head of a long table, the audience on both sides"
+
+- title: Ayush's farewell
+  photos:
+    - farewell-1.webp: The group crowded round a chair in the lab, one of them holding a notebook with the group drawn on its cover
+    - farewell-2.webp: The group along both sides of a restaurant table, smiling at the camera
+    - farewell-3.webp: A gift is handed across the restaurant table while the others clap
+  stacked: farewell-2.webp, farewell-3.webp
+
+- title: The group
+  date: 15 June 2023
+  photos:
+    - group-2023.webp: Members of the group in a row on a path beside a sports field, trees behind them
+
+- title: ISHR 2026
+  date: 8 to 10 May 2026
+  photos:
+    - ishr-1.webp: Eight members of the group with conference badges in front of the ISHR 2026 banner
+    - ishr-2.webp: Seven members of the group in a corridor beside the ISHR 2026 poster
+
+- title: Lab dinner
+  photos:
+    - dinner-1.webp: The group at a long restaurant table, seen from one end
+
+- title: Matrix Biology Research Convergence
+  date: 9 and 10 January 2025
+  photos:
+    - matrix-1.webp: Participants of the Matrix Biology Research Convergence on a lawn, either side of the conference banner
+    - matrix-2.webp: A discussion round an oval table, with two speakers standing
+
+- title: Teacher's Day
+  photos:
+    - teachers-1.webp: Nine people standing in a row outside a restaurant in the evening
+    - teachers-2.webp: The group standing beside a laid table indoors
+    - teachers-3.webp: A cake with fruit on top is cut at the table

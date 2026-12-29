@@ -1,0 +1,121 @@
+# RESEARCH
+# The words of the Research page. The figures from papers and the drawings are not in this file.
+# A paper is named by its number in papers.yml, or by its DOI.
+
+introduction: How does disease remodel the extracellular matrix of the heart? We ask four questions about one protein and one organ, from a patient's blood down to a single bond. Each comes with what we have found so far and the papers behind it.
+
+why we study this:
+  - Heart disease and diabetes have reached epidemic proportions in India, and treating them weighs on families, hospitals and working people alike. Coronary artery disease can leave the heart scarred, and that scarring can end in heart failure.
+  - It is still hard to say how these diseases begin, or which signs predict their course.
+
+what we want to know:
+  - How heart cells change, and how the extracellular matrix around them is remodeled, as fibrosis sets in
+  - What drives cardiac fibrosis, step by step
+  - Which new biomarkers show heart failure getting worse
+
+how we go about it: We measure proteins and small molecules side by side. Proteomics shows which proteins change, how they are modified and what they bind. Metabolomics shows how the heart's chemistry is rewired. Together they can give a panel of blood markers that predicts disease better than any single one, and that panel has to be tested in Indian patients.
+
+# --- "Start with these", at the top of the Publications page ---
+
+papers to start with:
+  - text: The timing of collagen separates a heart that scars from one that recovers
+    paper: 61
+
+  - text: Reading the collagen marks in two layers of one human gland
+    paper: 57
+
+  - text: One added oxygen on proline steadies the whole collagen helix
+    paper: 50
+
+  - text: Eight lipids and two proteins in blood mark dilated cardiomyopathy
+    paper: 54
+
+# --- The four research areas. Keep the "area" line of each as it is. ---
+
+areas:
+  - area: fibrosis
+    title: Cardiac fibrosis and repair
+    question: Why does one heart scar while another heals?
+    text:
+      - Collagen fills the gap when heart muscle dies, and it stops the wall from rupturing. The same collagen then makes the heart stiff, and stiffness leads to heart failure. This rebuilding of the mesh around heart cells is called extracellular matrix remodeling.
+      - We follow collagen through the weeks after injury in mice, whose hearts scar, and in zebrafish data, where the heart grows back. Comparing the two shows where repair and scarring part ways.
+    methods:
+      - Mouse models of heart injury
+      - Histology and image analysis
+      - Matrix proteomics
+      - Mathematical modelling
+    findings:
+      - text: In injured mouse hearts, collagen climbs steeply and then holds steady as a stable scar. In zebrafish it breaks down early and returns toward its starting level.
+        paper: 61
+
+      - text: Free image software can measure scar tissue in stained heart sections. It agrees moderately to strongly with expert raters, and reads slightly high.
+        paper: 62
+
+      - text: "Review: the proteases that switch on collagen's crosslinking enzymes, and why they matter in fibrosis."
+        paper: 56
+    papers: 61, 62, 56, 51, 48, 36
+
+  - area: modifications
+    title: Collagen modification mapping
+    question: Which sites on collagen change, and by how much?
+    text:
+      - Enzymes add hydroxyl groups and sugars to collagen at exact positions. These marks affect how collagen folds, crosslinks and meets cells, but they make its peptides hard to read.
+      - We built our own mass spectrometry workflow to locate these sites and measure how often they are modified, then used it across hearts, arteries, glands and species.
+    methods:
+      - High-resolution LC-MS/MS
+      - PTM-aware database searching
+      - Site occupancy measurement
+      - Reanalysis of public datasets
+    findings:
+      - text: "The first site-by-site map of collagen modifications in the zebrafish heart: 36 collagen chains, 19 of them reported for the first time."
+        paper: 35
+
+      - text: In the human adrenal gland, the outer and inner layers carry the same kinds of collagen mark. How often some sites are marked seems to vary between them.
+        paper: 57
+
+      - text: Near-identical collagen peptides often leave the chromatography column together, so some sites cannot be told apart with current methods.
+        paper: 59
+    papers: 35, 57, 59, 58, 46, 37
+
+  - area: structure
+    title: Collagen structure and chemistry
+    question: What holds the triple helix together?
+    text:
+      - Collagen is three strands wound into one rope. A single added oxygen on proline does much to keep that rope stable.
+      - With Dr. Bhaskar Mondal's group, we use quantum chemistry to explain why, and compare the enzymes that place these marks.
+    methods:
+      - Density functional theory
+      - Structural comparison of enzymes
+      - Molecular modelling
+    findings:
+      - text: Adding a hydroxyl group to proline tilts its ring into the shape the helix prefers, and strengthens the weak electronic contacts that steady the strand.
+        paper: 50
+
+      - text: A side-by-side look at the three lysyl hydroxylases and the enzymes that add collagen's sugars, down to their active sites.
+        paper: 60
+
+      - text: "Review: how one modification, 4-hydroxyproline, underpins the whole triple helix."
+        paper: 55
+    papers: 50, 60, 55, 52
+
+  - area: biomarkers
+    title: Biomarkers of heart failure
+    question: What in the blood gives a failing heart away?
+    text:
+      - Today's tests are not specific enough for dilated cardiomyopathy or cardiorenal syndrome.
+      - Working with clinicians and Indian patient cohorts, we measure proteins and lipids in plasma and test which ones set these patients apart.
+    methods:
+      - Plasma proteomics and lipidomics
+      - Machine learning
+      - ELISA validation
+      - Patient cohorts
+    findings:
+      - text: In a study of 360 people, eight lipids and two proteins, beta-2-microglobulin and tetranectin, together separated dilated cardiomyopathy from controls with an AUC of 0.99. The standard marker, NT-proBNP, reached 0.96.
+        paper: 54
+
+      - text: In an Indian cohort, acute cardiorenal syndrome stood out as a condition of its own, distinct from heart failure or kidney injury alone.
+        paper: 53
+
+      - text: Protein signatures in blood that point to infection in people with acutely worsening cirrhosis, tested across 391 patients.
+        paper: 49
+    papers: 54, 53, 49, 41, 38, 34

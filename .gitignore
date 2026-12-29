@@ -4,3 +4,5 @@ dist/
 .cache/
 .private-words
 .env
+message.md
+to-send.md
