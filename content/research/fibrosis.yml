@@ -1,0 +1,94 @@
+# CARDIAC FIBROSIS AND REPAIR, an area of the Research page
+# The easiest way to change it is the edit page: https://trayambakbasak.github.io/CDR-G/edit.html
+#
+#   place       where the area stands on the page: 1 is the first
+#   hidden      yes, to take the area off the website without deleting it
+#   home page   yes, to give an area added later a place on the home page
+#   colour, drawing, mood, look   how it looks. Leave them out, and the site chooses by itself.
+#   sections    everything under the first text, from top to bottom. Each one names its template:
+#               figure, pictures, comparison, steps, numbers, photo, drawing or words
+#   design      a section with this line was drawn by hand. Its words can change; keep the line.
+
+place: 1
+title: Cardiac fibrosis and repair
+question: Why does one heart scar while another heals?
+text:
+  - Collagen fills the gap when heart muscle dies, and it stops the wall from rupturing. The same collagen then makes the heart stiff, and stiffness leads to heart failure. This rebuilding of the mesh around heart cells is called extracellular matrix remodeling.
+  - We follow collagen through the weeks after injury in mice, whose hearts scar, and in zebrafish data, where the heart grows back. Comparing the two shows where repair and scarring part ways.
+methods:
+  - Mouse models of heart injury
+  - Histology and image analysis
+  - Matrix proteomics
+  - Mathematical modelling
+findings:
+  - text: In injured mouse hearts, collagen climbs steeply and then holds steady as a stable scar. In zebrafish it breaks down early and returns toward its starting level.
+    paper: 61
+
+  - text: Free image software can measure scar tissue in stained heart sections. It agrees moderately to strongly with expert raters, and reads slightly high.
+    paper: 62
+
+  - text: "Review: the proteases that switch on collagen's crosslinking enzymes, and why they matter in fibrosis."
+    paper: 56
+papers: 61, 62, 56, 51, 48, 36
+
+sections:
+  - template: comparison
+    design: mouse and zebrafish
+    title: One heart scars. Another heals.
+    text: After an injury, collagen in a mouse heart climbs and stays. In a zebrafish it breaks down early and returns toward its starting level.
+    paper: 61
+    pictures:
+      - title: Mouse
+        text: The scar stays
+      - title: Zebrafish
+        text: The heart heals
+
+  - template: photo
+    design: heartbeat
+    title: A heartbeat, stretched out in time
+    text: A mouse heart squeezes more than five times a second, too fast to follow. Here it is slowed five times. Each ring is the wall of the main pumping chamber, seen across by ultrasound, one moment behind the next.
+
+  - template: figure
+    design: days
+    title: Thirty days, from muscle to scar
+    text: Heart tissue from injured mice, stained so that muscle shows red and collagen blue. The genes for collagen peak early. The collagen itself keeps building up.
+    picture: day-by-day
+    description: Five stained sections of mouse heart, from day 0 to day 30 after injury, with blue collagen spreading through red muscle; a chart of the collagen area climbing; and charts of three collagen genes that peak on day 3
+    paper: 61
+    figure: Fig. 1D, E and F
+    licence: CC BY-NC
+    steps:
+      - Day 3: Three collagen genes are more than three times as active as before the injury. There is still hardly any blue.
+      - Day 18: "The genes are back to normal. The collagen is not: it now covers about 8% of the area."
+      - Day 30: Close to a tenth of the area is collagen.
+    pictures:
+      - title: The heart weakens
+        text: Before the injury, the main chamber pumps out about 76% of its blood with each beat. By day 30 it is about 65%.
+        picture: heart-weakens
+        description: "Chart: the share of blood the heart pumps out per beat falls from about 76% to about 65% over thirty days"
+        figure: Fig. 1B
+      - title: Fastest around day 12
+        text: An equation fitted to the measurements shows collagen building up fastest around day 12, then slowing almost to a stop by day 30.
+        picture: how-fast
+        description: "Chart: the speed of collagen build-up rises, peaks around day 12 and falls close to zero by day 30"
+        figure: Fig. 2D
+      - title: Many starts, one end
+        text: "Start the same equation with a little collagen or a lot, and it settles at the same amount: about 12 times normal."
+        picture: same-end
+        description: "Chart: many curves that start at different amounts of collagen and all meet at the same level"
+        figure: Fig. 2C
+      - title: The zebrafish recovers
+        text: Collagen climbs in the mouse (red). In the zebrafish (green) it dips in the first week, then returns to about 95% of where it began.
+        picture: two-animals
+        description: "Chart of collagen over thirty days: the mouse line climbs, the zebrafish line stays near its start"
+        figure: Fig. 5D
+
+  - template: figure
+    design: scars
+    title: Two ways a heart scars
+    text: After a heart attack, dead muscle is replaced by scar (centre). Under high pressure, muscle cells grow and collagen builds up between them (right). Each column runs from the whole heart down to the matrix.
+    picture: two-scars
+    description: Diagram of a healthy heart, a heart after an attack and a heart under pressure overload, each shown from organ to cell to matrix
+    paper: 51
+    figure: Fig. 1
+    licence: CC BY-NC-ND

@@ -1,0 +1,53 @@
+# COLLAGEN MODIFICATION MAPPING, an area of the Research page
+# The easiest way to change it is the edit page: https://trayambakbasak.github.io/CDR-G/edit.html
+#
+#   place       where the area stands on the page: 1 is the first
+#   hidden      yes, to take the area off the website without deleting it
+#   home page   yes, to give an area added later a place on the home page
+#   colour, drawing, mood, look   how it looks. Leave them out, and the site chooses by itself.
+#   sections    everything under the first text, from top to bottom. Each one names its template:
+#               figure, pictures, comparison, steps, numbers, photo, drawing or words
+#   design      a section with this line was drawn by hand. Its words can change; keep the line.
+
+place: 2
+title: Collagen modification mapping
+question: Which sites on collagen change, and by how much?
+text:
+  - Enzymes add hydroxyl groups and sugars to collagen at exact positions. These marks affect how collagen folds, crosslinks and meets cells, but they make its peptides hard to read.
+  - We built our own mass spectrometry workflow to locate these sites and measure how often they are modified, then used it across hearts, arteries, glands and species.
+methods:
+  - High-resolution LC-MS/MS
+  - PTM-aware database searching
+  - Site occupancy measurement
+  - Reanalysis of public datasets
+findings:
+  - text: "The first site-by-site map of collagen modifications in the zebrafish heart: 36 collagen chains, 19 of them reported for the first time."
+    paper: 35
+
+  - text: In the human adrenal gland, the outer and inner layers carry the same kinds of collagen mark. How often some sites are marked seems to vary between them.
+    paper: 57
+
+  - text: Near-identical collagen peptides often leave the chromatography column together, so some sites cannot be told apart with current methods.
+    paper: 59
+papers: 35, 57, 59, 58, 46, 37
+
+sections:
+  - template: figure
+    design: made
+    title: How a cell builds collagen
+    text: Enzymes mark each chain, three chains wind into a helix, and the helix leaves the cell. Outside, its ends are cut away and crosslinks tie the helices together. At the lower right is the tangled matrix of a scar.
+    picture: collagen-made
+    description: Diagram of collagen being made inside a cell, leaving it, and being crosslinked outside into a healthy or a fibrotic matrix
+    paper: 51
+    figure: Fig. 3
+    licence: CC BY-NC-ND
+
+  - template: figure
+    design: sugars
+    title: Three steps, three marks on one lysine
+    text: Enzymes add a hydroxyl group to lysine, then one sugar, then a second. We find which of these forms sites carry in real tissue and, where we can, how often.
+    picture: lysine-steps
+    description: "Chemical scheme: lysine gains a hydroxyl group, then one sugar, then a second sugar, with the enzyme for each step"
+    paper: 60
+    figure: Fig. 1C
+    licence: CC BY

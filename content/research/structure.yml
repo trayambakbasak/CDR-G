@@ -1,0 +1,52 @@
+# COLLAGEN STRUCTURE AND CHEMISTRY, an area of the Research page
+# The easiest way to change it is the edit page: https://trayambakbasak.github.io/CDR-G/edit.html
+#
+#   place       where the area stands on the page: 1 is the first
+#   hidden      yes, to take the area off the website without deleting it
+#   home page   yes, to give an area added later a place on the home page
+#   colour, drawing, mood, look   how it looks. Leave them out, and the site chooses by itself.
+#   sections    everything under the first text, from top to bottom. Each one names its template:
+#               figure, pictures, comparison, steps, numbers, photo, drawing or words
+#   design      a section with this line was drawn by hand. Its words can change; keep the line.
+
+place: 3
+title: Collagen structure and chemistry
+question: What holds the triple helix together?
+text:
+  - Collagen is three strands wound into one rope. A single added oxygen on proline does much to keep that rope stable.
+  - With Dr. Bhaskar Mondal's group, we use quantum chemistry to explain why, and compare the enzymes that place these marks.
+methods:
+  - Density functional theory
+  - Structural comparison of enzymes
+  - Molecular modelling
+findings:
+  - text: Adding a hydroxyl group to proline tilts its ring into the shape the helix prefers, and strengthens the weak electronic contacts that steady the strand.
+    paper: 50
+
+  - text: A side-by-side look at the three lysyl hydroxylases and the enzymes that add collagen's sugars, down to their active sites.
+    paper: 60
+
+  - text: "Review: how one modification, 4-hydroxyproline, underpins the whole triple helix."
+    paper: 55
+papers: 50, 60, 55, 52
+
+sections:
+  - template: figure
+    design: enzymes
+    title: Four proteins lock into one machine
+    text: "Two copies of LH3 and two of GLT25D1 join into one complex. Together they add the hydroxyl group and both sugars to collagen's lysines. The box shows where they meet. Structure: PDB 8ZGE."
+    picture: enzyme-complex
+    description: Molecular surface of the LH3 and GLT25D1 complex, four proteins joined together, with a close-up of the residues where they meet
+    paper: 60
+    figure: Fig. 3
+    licence: CC BY
+
+  - template: figure
+    design: helices
+    title: One added oxygen, a steadier helix
+    text: The lower helix is a model of collagen with plain proline. The upper one is built with 4-hydroxyproline, the form the body's enzymes make. It withstands more heat.
+    picture: two-helices
+    description: Two collagen helices, one with proline and one with 4-hydroxyproline, which is more stable to heat, and the reaction between them
+    paper: 55
+    figure: Fig. 1C
+    licence: CC BY

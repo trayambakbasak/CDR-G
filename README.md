@@ -4,7 +4,21 @@ The website of Dr. Trayambak Basak's research group at IIT Mandi: https://trayam
 
 This page explains how to change it. You need a web browser and your GitHub account. You don't need to know any code.
 
-## Change the website in three steps
+## The easy way: the edit page
+
+**https://trayambakbasak.github.io/CDR-G/edit.html**
+
+1. **Choose** what you want to change: news, research, papers, people, events, awards, projects or the lab.
+2. **Fill in** a short form. Beside it you see how it will look on the website, on a laptop or a phone, light or dark.
+3. **Save.** GitHub opens with everything filled in. Press the green **Commit changes...** button, then **Commit changes** once more.
+
+The website updates by itself in two or three minutes.
+
+Research areas and their sections can be added, moved, hidden and removed there too. A section is made from one of eight layouts, and its colours, its side and its drawing are chosen to fit the sections around it. Press **Another look** for a different one. A drawing of your own on white paper is cut out and printed in the colour of its section.
+
+The rest of this page is about changing the files yourself, which does the same.
+
+## Change the files in three steps
 
 1. **Open** what you want to change, from the table below. It opens as a page of plain text.
 2. **Edit** the words. To add something, copy an item that is already there, paste it above, and change the words.
@@ -21,7 +35,8 @@ The website updates by itself in two or three minutes.
 | People and alumni | [people.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/people.yml) |
 | Events, with photos | [events.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/events.yml) |
 | Dr. Basak's posts and duties, contact, joining, courses | [lab.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/lab.yml) |
-| The words on the Research page | [research.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/research.yml) |
+| The top of the Research page | [research.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/research.yml) |
+| One research area and its sections | [the research folder](https://github.com/trayambakbasak/CDR-G/tree/main/content/research): open a file, then press the pencil |
 | **Add photos** | [Upload to the photos folder](https://github.com/trayambakbasak/CDR-G/upload/main/photos) |
 
 Each file begins with a short note on what you can write in it.
@@ -109,6 +124,31 @@ Open [people.yml](https://github.com/trayambakbasak/CDR-G/edit/main/content/peop
 left: 2031
   now: Postdoc at the University of Oxford
 ```
+
+## Add a research area
+
+Open [a new file in the research folder](https://github.com/trayambakbasak/CDR-G/new/main/content/research?filename=heart-regeneration.yml). Its name becomes the name used for `area` in the other files. Paste this and change the words:
+
+```yaml
+title: Heart regeneration
+question: Can a scarred heart be taught to heal?
+text: A zebrafish regrows a lost piece of heart within two months. We look at what the matrix around its cells does differently.
+sections:
+  - template: steps
+    title: One week that decides
+    text: What a newborn mouse heart can do, and when it stops.
+    steps:
+      - Day 1: A lost piece grows back.
+      - Day 7: The heart closes the wound with a scar instead.
+  - template: drawing
+    title: Small hearts, large lessons
+    text: Mice are where every question of ours starts.
+    drawing: mice
+```
+
+To take an area off the website for a while, add the line `hidden: yes` to its file. The templates are `figure`, `pictures`, `comparison`, `steps`, `numbers`, `photo`, `drawing` and `words`.
+
+A figure from a paper may be shown only if the paper has a Creative Commons licence. Its first page says so.
 
 ## Add an event with photos
 

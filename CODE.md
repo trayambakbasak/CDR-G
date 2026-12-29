@@ -6,20 +6,40 @@ How to change the words and photos is in the [README](README.md). This page is a
 
 Every change to `main` starts `.github/workflows/publish.yml`:
 
-1. `tools/look-over.ts --tidy` completes new papers from their DOI (`tools/papers.ts`, from Crossref), makes new photos upright and light and removes their location, and checks everything in `content/`. What it completed is saved to the repository.
-2. If something cannot be shown, the run stops, the site stays as it was, and whoever made the change gets a comment on their commit, which GitHub also sends by email.
+1. `tools/tidy.ts` puts changes from the edit page in their place, completes new papers from their DOI and looks up the licence of a figure (`tools/papers.ts`, from Crossref), makes new photos upright and light and removes their location. The result is saved to the repository.
+2. `tools/look-over.ts` checks everything in `content/`. If something cannot be shown, the run stops, the site stays as it was, and whoever made the change gets a comment on their commit, which GitHub also sends by email.
 3. Otherwise `build.ts` makes the pages and pictures, and they are published.
 
 | Folder | What is in it |
 |--------|---------------|
-| `content/` | The words, in YAML. `src/plain.ts` reads it more kindly than usual; `src/content.ts` lists the fields of each file |
+| `content/` | The words, in YAML. `src/plain.ts` reads it more kindly than usual; `src/fields.ts` lists the fields of each file; `src/content.ts` checks them |
+| `content/changes/` | Changes from the edit page, for the moment between saving and `tools/tidy.ts` |
+| `src/edit/` | The edit page, `edit.html` |
 | `photos/` | Photos as they were uploaded. `src/photos.ts` makes the web copies and `src/face.ts` finds the face for portraits |
 | `src/data/` | Settings the group does not edit: funders and their logos, figures, credits, citations, papers from before the group |
 | `src/engine.ts` | Every page |
 | `styles/atlas/` | The design: the home page, colours, drawings and motion |
 | `assets/` | Engravings, figures, logos and portraits, ready for the web |
 
-To add a field, name it in `src/content.ts`, use it in `src/engine.ts`, and describe it at the top of its file.
+To add a field, name it in `src/fields.ts`, use it in `src/content.ts` and `src/engine.ts`, ask for it in `src/edit/forms.ts`, and describe it at the top of its file.
+
+## Research sections
+
+Each area is a file in `content/research/`, with a list of sections. `src/sections.ts` draws the eight templates and `styles/atlas/sections.css` styles them. Sections with a `design` were drawn by hand; their settings are in `src/data/research.json`.
+
+`src/look.ts` gives the others their look. The colours are a walk through a Markov chain that remembers two sections:
+
+- every ground is a state, and `joins` says how well one follows another
+- a `mood` (`atlas`, `warm`, `cool`, `fresh`) says how much each ground is liked
+- two grounds of one family never meet, by day or by night, and none comes back within three
+- a drawing stands only where it can be seen, sides alternate, and room is kept for what hangs over an edge
+- the walk is drawn from the words of the heading and the number in `look`, so it is always the same for the same section
+
+To add a ground, give it a day and a night colour in `src/look.ts` and its inks in `sections.css`, then run the checks. `src/press.ts` takes the paper away from an uploaded drawing.
+
+## The edit page
+
+It has no server and holds no key. A change is kept in the browser as a small text (`src/change.ts`) until it is saved as a new file on GitHub, where the editor is signed in. The preview uses `src/sections.ts` and `src/look.ts`, the same code as the site. Each change carries a mark of what it replaces, so nothing newer is ever overwritten.
 
 ## See it on your own computer
 
@@ -40,6 +60,7 @@ The pages are in `dist/`. Open them through a local web server: browsers block s
 | `bun tools/look-over.ts` | what is in `content/` and `photos/` |
 | `bun tools/try-content.ts` | the reader, on everyday slips and on real mistakes |
 | `bun tools/try-readme.ts` | every recipe in the README, copied as it stands |
+| `bun tools/try-edit.ts` | the edit page, used like a person would, up to the finished site. Needs Google Chrome, and `bun build.ts` first |
 | `bun tools/check.ts` | every page like a visitor, on a phone, a tablet and a laptop. Needs Google Chrome. Also with `--wide` and `--dark` |
 
 ## Light and dark
@@ -58,7 +79,7 @@ The Research page shows figures from the group's own papers, exactly as publishe
 
 1. Save the figure as a PNG in `assets/plates/`, and add a line for it in `tools/figures.ts`
 2. Run `bun tools/figures.ts`
-3. Add it under `figures` in `src/data/research.json`, in its area, with its number, its paper and its licence (`lic`: `by`, `by-nc` or `by-nc-nd`; `by` if left out)
+3. Add a section with `template: figure` to its area in `content/research/`, with its number, its paper and its licence
 
 Use only a paper whose first page names a Creative Commons licence. One marked ND must be shown whole. For any other paper, ask the publisher first.
 

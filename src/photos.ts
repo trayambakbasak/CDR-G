@@ -1,8 +1,8 @@
 // The photos/ folder: anything a phone or a camera makes can be dropped there. A photo is found by its name, however it is written, and comes out upright, at web size,
 // with camera and location data removed. Nothing in the picture is altered.
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs"; import sharp from "sharp"; import { face } from "./face.ts"; import { apart, nearest } from "./plain.ts";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs"; import sharp from "sharp"; import { face } from "./face.ts"; import { apart, nearest } from "./plain.ts"; import { press } from "./press.ts"; import { slug } from "./words.ts";
 const root = new URL("../", import.meta.url).pathname, dir = (process.env.SITE_EDITS ?? root).replace(/\/?$/, "/") + "photos/", cache = root + ".cache/"; mkdirSync(cache, { recursive: true });
-export const slug = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+export { slug };
 const kind = /\.(jpe?g|png|webp|heic|heif|gif|avif|tiff?)$/i, stem = (f: string) => slug(f.replace(kind, ""));
 export const photos = existsSync(dir) ? readdirSync(dir).filter(f => kind.test(f)).sort() : [];
 /** The file a name means: "IMG 2041.JPG", "img-2041" and "img_2041.jpg" are the same photo. */
@@ -22,6 +22,11 @@ const made = async (name: string, from: string, make: (b: Buffer) => Promise<Buf
 export const used = new Set<string>();
 /** The web copy of a photo, at most 2000 px. A WebP that is small enough is used as it is. */
 export const web = async (file: string) => { const from = dir + file; if (/\.webp$/i.test(file)) { const m = await sharp(from).metadata(); if (Math.max(m.width!, m.height!) <= 2000 && !m.exif) return from; } return made("life/" + photoKey(file), from, async b => (await open(b)).resize(2000, 2000, { fit: "inside", withoutEnlargement: true }).webp({ quality: 84, effort: 5 }).toBuffer()); };
+/** A figure from a paper or a chart: on white, large enough for its small print. */
+export const figure = (file: string) => made("fig/" + photoKey(file), dir + file, async b => (await open(b)).resize(2200, 2200, { fit: "inside", withoutEnlargement: true }).flatten({ background: "#fff" }).webp({ quality: 92, effort: 5 }).toBuffer());
+/** A drawing with its paper taken away (src/press.ts), and what kind it turned out to be. */
+export const drawing = async (file: string) => { const to = await made("drawn/" + photoKey(file), dir + file, async b => { const { data, info } = await (await open(b)).resize(1500, 1500, { fit: "inside", withoutEnlargement: true }).ensureAlpha().raw().toBuffer({ resolveWithObject: true }), p = press(data, info.width, info.height); return sharp(p.px, { raw: { width: p.w, height: p.h, channels: 4 } }).withExif({ IFD0: { ImageDescription: `${p.kind} ${p.tone}` } }).webp({ quality: 88, alphaQuality: 92, effort: 5 }).toBuffer(); });
+  const m = await sharp(to).metadata(), [kind, tone] = m.exif!.toString("latin1").match(/(print|cut|whole) (ink|dark|pale|)/)!.slice(1); return { to, kind: kind as "print" | "cut" | "whole", tone: tone as "ink" | "dark" | "pale" | "" }; };
 /** A logo: at most 600 px, nothing lost, and white or empty edges cut away. */
 export const logo = (file: string) => made("fund/" + photoKey(file), dir + file, async b => (await open(b)).trim().resize(600, 300, { fit: "inside", withoutEnlargement: true }).webp({ lossless: true, effort: 6 }).toBuffer());
 /** A portrait from an ordinary photo: upright for the People page and square for the circles, both cropped round the face, with the photo's own background. */

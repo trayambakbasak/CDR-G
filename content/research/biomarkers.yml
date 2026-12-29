@@ -1,0 +1,63 @@
+# BIOMARKERS OF HEART FAILURE, an area of the Research page
+# The easiest way to change it is the edit page: https://trayambakbasak.github.io/CDR-G/edit.html
+#
+#   place       where the area stands on the page: 1 is the first
+#   hidden      yes, to take the area off the website without deleting it
+#   home page   yes, to give an area added later a place on the home page
+#   colour, drawing, mood, look   how it looks. Leave them out, and the site chooses by itself.
+#   sections    everything under the first text, from top to bottom. Each one names its template:
+#               figure, pictures, comparison, steps, numbers, photo, drawing or words
+#   design      a section with this line was drawn by hand. Its words can change; keep the line.
+
+place: 4
+title: Biomarkers of heart failure
+question: What in the blood gives a failing heart away?
+text:
+  - Today's tests are not specific enough for dilated cardiomyopathy or cardiorenal syndrome.
+  - Working with clinicians and Indian patient cohorts, we measure proteins and lipids in plasma and test which ones set these patients apart.
+methods:
+  - Plasma proteomics and lipidomics
+  - Machine learning
+  - ELISA validation
+  - Patient cohorts
+findings:
+  - text: In a study of 360 people, eight lipids and two proteins, beta-2-microglobulin and tetranectin, together separated dilated cardiomyopathy from controls with an AUC of 0.99. The standard marker, NT-proBNP, reached 0.96.
+    paper: 54
+
+  - text: In an Indian cohort, acute cardiorenal syndrome stood out as a condition of its own, distinct from heart failure or kidney injury alone.
+    paper: 53
+
+  - text: Protein signatures in blood that point to infection in people with acutely worsening cirrhosis, tested across 391 patients.
+    paper: 49
+papers: 54, 53, 49, 41, 38, 34
+
+sections:
+  - template: figure
+    design: study
+    title: From a blood sample to ten markers
+    text: We took blood from 188 people with dilated cardiomyopathy and 172 without it, and measured the proteins and lipids in it. Machine learning picked out the ones that differ most, and the top proteins were tested again in a second group.
+    picture: blood-study
+    description: "Diagram of the study: blood samples, protein and lipid measurements, machine learning and validation in a second group"
+    paper: 54
+    figure: Fig. 1
+    licence: CC BY
+
+  - template: figure
+    design: kidney
+    title: When the heart fails, the kidney can follow
+    text: In acute cardiorenal syndrome a weak heart starves the kidney of blood, and the injured kidney sends back signals that harm the heart. Each organ gives off its own markers.
+    picture: heart-kidney
+    description: Diagram of the heart and the kidney harming each other in acute cardiorenal syndrome, with the markers each one releases
+    paper: 53
+    figure: Fig. 1
+    licence: CC BY
+
+  - template: figure
+    design: patients
+    title: Three clinic measurements, four groups
+    text: Each dot is one person, placed using how well the heart pumps, how well the kidney filters, and creatinine in the blood. CRS is acute cardiorenal syndrome, CHF heart failure, AKI kidney injury and CON healthy controls. Similar measurements were used to sort the patients, so some separation is expected.
+    picture: patients
+    description: "Scatter plot of patients in four groups: cardiorenal syndrome, heart failure, kidney injury and healthy controls"
+    paper: 53
+    figure: Fig. 2D
+    licence: CC BY

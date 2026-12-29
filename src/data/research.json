@@ -1,250 +1,131 @@
 {
- "names": {
-  "fibrosis": "fibrosis",
-  "modifications": "ptm",
-  "structure": "structure",
-  "biomarkers": "biomarkers"
+ "ids": {
+  "modifications": "ptm"
  },
- "areas": {
-  "fibrosis": {
-   "duo": {
-    "title": "One heart scars. Another heals.",
-    "text": "After an injury, collagen in a mouse heart climbs and stays. In a zebrafish it breaks down early and returns toward its starting level.",
-    "n": 61,
-    "left": {
-     "pic": "art/a-mice-night",
-     "alt": "Etching of two field mice, one sitting on a stone",
-     "label": "Mouse",
-     "note": "The scar stays"
-    },
-    "right": {
-     "pic": "art/a-rerio-night",
-     "alt": "Drawing of a zebrafish from 1878: a slim striped fish with two fine feelers",
-     "label": "Zebrafish",
-     "note": "The heart heals"
-    }
+ "plates": {
+  "fibrosis": 0,
+  "modifications": 1,
+  "structure": 2,
+  "biomarkers": 3
+ },
+ "designs": {
+  "mouse and zebrafish": {
+   "ground": "wine",
+   "left": {
+    "pic": "art/a-mice-night",
+    "alt": "Etching of two field mice, one sitting on a stone"
    },
-   "echo": {
-    "title": "A heartbeat, stretched out in time",
-    "text": "A mouse heart squeezes more than five times a second, too fast to follow. Here it is slowed five times. Each ring is the wall of the main pumping chamber, seen across by ultrasound, one moment behind the next.",
-    "alt": "Ultrasound cross-sections of a beating mouse heart, standing one behind another like a tunnel that narrows and widens",
-    "traceAlt": "A beating mouse heart in cross-section, writing its own recording: the walls closing in on the chamber at each beat, the ECG, and blood flowing in",
-    "labels": [
-     {
-      "id": "chamber",
-      "name": "Chamber",
-      "note": "narrows with each squeeze"
-     },
-     {
-      "id": "ecg",
-      "name": "Heartbeat",
-      "note": "ECG"
-     },
-     {
-      "id": "blood",
-      "name": "Blood",
-      "note": "filling the chamber"
-     },
-     {
-      "id": "mm",
-      "note": "1 mm"
-     }
-    ],
-    "scans": [
-     {
-      "pic": "fig/scan-across",
-      "name": "Seen across",
-      "note": "The view behind the rings and the recording above",
-      "alt": "Ultrasound scan of a mouse heart cut across: a dark round chamber inside its wall, with a millimetre ruler at the side",
-      "marks": [
-       [
-        "Front wall",
-        49.5,
-        22
-       ],
-       [
-        "Chamber",
-        49.5,
-        39
-       ],
-       [
-        "Back wall",
-        49.5,
-        57
-       ]
-      ]
-     },
-     {
-      "pic": "fig/scan-along",
-      "name": "Seen lengthwise",
-      "note": "The chamber as a long oval, with the tip of the heart at the left",
-      "alt": "Ultrasound scan of a mouse heart cut lengthwise: a long dark chamber that closes at the tip of the heart on the left, with a millimetre ruler at the side",
-      "marks": [
-       [
-        "Front wall",
-        38,
-        23
-       ],
-       [
-        "Chamber",
-        36,
-        38.5
-       ],
-       [
-        "Back wall",
-        31,
-        52
-       ]
-      ]
-     }
-    ]
-   },
-   "figures": [
+   "right": {
+    "pic": "art/a-rerio-night",
+    "alt": "Drawing of a zebrafish from 1878: a slim striped fish with two fine feelers"
+   }
+  },
+  "heartbeat": {
+   "ground": "wine",
+   "ends": "white",
+   "alt": "Ultrasound cross-sections of a beating mouse heart, standing one behind another like a tunnel that narrows and widens",
+   "traceAlt": "A beating mouse heart in cross-section, writing its own recording: the walls closing in on the chamber at each beat, the ECG, and blood flowing in",
+   "labels": [
     {
-     "id": "days",
-     "title": "Thirty days, from muscle to scar",
-     "text": "Heart tissue from injured mice, stained so that muscle shows red and collagen blue. The genes for collagen peak early. The collagen itself keeps building up.",
-     "n": 61,
-     "fig": "Fig. 1D, E and F",
-     "lic": "by-nc",
-     "pic": "fig/day-by-day",
-     "alt": "Five stained sections of mouse heart, from day 0 to day 30 after injury, with blue collagen spreading through red muscle; a chart of the collagen area climbing; and charts of three collagen genes that peak on day 3",
-     "notes": [
+     "id": "chamber",
+     "name": "Chamber",
+     "note": "narrows with each squeeze"
+    },
+    {
+     "id": "ecg",
+     "name": "Heartbeat",
+     "note": "ECG"
+    },
+    {
+     "id": "blood",
+     "name": "Blood",
+     "note": "filling the chamber"
+    },
+    {
+     "id": "mm",
+     "note": "1 mm"
+    }
+   ],
+   "scans": [
+    {
+     "pic": "fig/scan-across",
+     "name": "Seen across",
+     "note": "The view behind the rings and the recording above",
+     "alt": "Ultrasound scan of a mouse heart cut across: a dark round chamber inside its wall, with a millimetre ruler at the side",
+     "marks": [
       [
-       "Day 3",
-       "Three collagen genes are more than three times as active as before the injury. There is still hardly any blue."
+       "Front wall",
+       49.5,
+       22
       ],
       [
-       "Day 18",
-       "The genes are back to normal. The collagen is not: it now covers about 8% of the area."
+       "Chamber",
+       49.5,
+       39
       ],
       [
-       "Day 30",
-       "Close to a tenth of the area is collagen."
+       "Back wall",
+       49.5,
+       57
       ]
-     ],
-     "phone": "fig/thirty-days",
-     "more": [
-      {
-       "pic": "fig/heart-weakens",
-       "alt": "Chart: the share of blood the heart pumps out per beat falls from about 76% to about 65% over thirty days",
-       "title": "The heart weakens",
-       "text": "Before the injury, the main chamber pumps out about 76% of its blood with each beat. By day 30 it is about 65%.",
-       "fig": "Fig. 1B"
-      },
-      {
-       "pic": "fig/how-fast",
-       "alt": "Chart: the speed of collagen build-up rises, peaks around day 12 and falls close to zero by day 30",
-       "title": "Fastest around day 12",
-       "text": "An equation fitted to the measurements shows collagen building up fastest around day 12, then slowing almost to a stop by day 30.",
-       "fig": "Fig. 2D"
-      },
-      {
-       "pic": "fig/same-end",
-       "alt": "Chart: many curves that start at different amounts of collagen and all meet at the same level",
-       "title": "Many starts, one end",
-       "text": "Start the same equation with a little collagen or a lot, and it settles at the same amount: about 12 times normal.",
-       "fig": "Fig. 2C"
-      },
-      {
-       "pic": "fig/two-animals",
-       "alt": "Chart of collagen over thirty days: the mouse line climbs, the zebrafish line stays near its start",
-       "title": "The zebrafish recovers",
-       "text": "Collagen climbs in the mouse (red). In the zebrafish (green) it dips in the first week, then returns to about 95% of where it began.",
-       "fig": "Fig. 5D"
-      }
      ]
     },
     {
-     "id": "scars",
-     "title": "Two ways a heart scars",
-     "text": "After a heart attack, dead muscle is replaced by scar (centre). Under high pressure, muscle cells grow and collagen builds up between them (right). Each column runs from the whole heart down to the matrix.",
-     "n": 51,
-     "fig": "Fig. 1",
-     "lic": "by-nc-nd",
-     "pic": "fig/two-scars",
-     "alt": "Diagram of a healthy heart, a heart after an attack and a heart under pressure overload, each shown from organ to cell to matrix",
-     "deco": "art/a-leeuwenhoek"
+     "pic": "fig/scan-along",
+     "name": "Seen lengthwise",
+     "note": "The chamber as a long oval, with the tip of the heart at the left",
+     "alt": "Ultrasound scan of a mouse heart cut lengthwise: a long dark chamber that closes at the tip of the heart on the left, with a millimetre ruler at the side",
+     "marks": [
+      [
+       "Front wall",
+       38,
+       23
+      ],
+      [
+       "Chamber",
+       36,
+       38.5
+      ],
+      [
+       "Back wall",
+       31,
+       52
+      ]
+     ]
     }
    ]
   },
-  "ptm": {
-   "figures": [
-    {
-     "id": "made",
-     "title": "How a cell builds collagen",
-     "text": "Enzymes mark each chain, three chains wind into a helix, and the helix leaves the cell. Outside, its ends are cut away and crosslinks tie the helices together. At the lower right is the tangled matrix of a scar.",
-     "n": 51,
-     "fig": "Fig. 3",
-     "lic": "by-nc-nd",
-     "pic": "fig/collagen-made",
-     "alt": "Diagram of collagen being made inside a cell, leaving it, and being crosslinked outside into a healthy or a fibrotic matrix",
-     "rope": "Three chains wound into one rope. The yellow dots are oxygens that enzymes add."
-    },
-    {
-     "id": "sugars",
-     "title": "Three steps, three marks on one lysine",
-     "text": "Enzymes add a hydroxyl group to lysine, then one sugar, then a second. We find which of these forms sites carry in real tissue and, where we can, how often.",
-     "n": 60,
-     "fig": "Fig. 1C",
-     "pic": "fig/lysine-steps",
-     "alt": "Chemical scheme: lysine gains a hydroxyl group, then one sugar, then a second sugar, with the enzyme for each step"
-    }
-   ]
+  "days": {
+   "ground": "wine",
+   "phone": "fig/thirty-days",
+   "pic": "fig/day-by-day"
   },
-  "structure": {
-   "figures": [
-    {
-     "id": "enzymes",
-     "title": "Four proteins lock into one machine",
-     "text": "Two copies of LH3 and two of GLT25D1 join into one complex. Together they add the hydroxyl group and both sugars to collagen's lysines. The box shows where they meet. Structure: PDB 8ZGE.",
-     "n": 60,
-     "fig": "Fig. 3",
-     "pic": "fig/enzyme-complex",
-     "alt": "Molecular surface of the LH3 and GLT25D1 complex, four proteins joined together, with a close-up of the residues where they meet"
-    },
-    {
-     "id": "helices",
-     "title": "One added oxygen, a steadier helix",
-     "text": "The lower helix is a model of collagen with plain proline. The upper one is built with 4-hydroxyproline, the form the body's enzymes make. It withstands more heat.",
-     "n": 55,
-     "fig": "Fig. 1C",
-     "pic": "fig/two-helices",
-     "alt": "Two collagen helices, one with proline and one with 4-hydroxyproline, which is more stable to heat, and the reaction between them"
-    }
-   ]
+  "scars": {
+   "ground": "ice",
+   "deco": "art/a-leeuwenhoek"
   },
-  "biomarkers": {
-   "figures": [
-    {
-     "id": "study",
-     "title": "From a blood sample to ten markers",
-     "text": "We took blood from 188 people with dilated cardiomyopathy and 172 without it, and measured the proteins and lipids in it. Machine learning picked out the ones that differ most, and the top proteins were tested again in a second group.",
-     "n": 54,
-     "fig": "Fig. 1",
-     "pic": "fig/blood-study",
-     "alt": "Diagram of the study: blood samples, protein and lipid measurements, machine learning and validation in a second group"
-    },
-    {
-     "id": "kidney",
-     "title": "When the heart fails, the kidney can follow",
-     "text": "In acute cardiorenal syndrome a weak heart starves the kidney of blood, and the injured kidney sends back signals that harm the heart. Each organ gives off its own markers.",
-     "n": 53,
-     "fig": "Fig. 1",
-     "pic": "fig/heart-kidney",
-     "alt": "Diagram of the heart and the kidney harming each other in acute cardiorenal syndrome, with the markers each one releases",
-     "deco": "art/a-kidneys"
-    },
-    {
-     "id": "patients",
-     "title": "Three clinic measurements, four groups",
-     "text": "Each dot is one person, placed using how well the heart pumps, how well the kidney filters, and creatinine in the blood. CRS is acute cardiorenal syndrome, CHF heart failure, AKI kidney injury and CON healthy controls. Similar measurements were used to sort the patients, so some separation is expected.",
-     "n": 53,
-     "fig": "Fig. 2D",
-     "pic": "fig/patients",
-     "alt": "Scatter plot of patients in four groups: cardiorenal syndrome, heart failure, kidney injury and healthy controls"
-    }
-   ]
+  "made": {
+   "ground": "night",
+   "rope": "Three chains wound into one rope. The yellow dots are oxygens that enzymes add."
+  },
+  "sugars": {
+   "ground": "gold"
+  },
+  "enzymes": {
+   "ground": "night"
+  },
+  "helices": {
+   "ground": "ice"
+  },
+  "study": {
+   "ground": "wine"
+  },
+  "kidney": {
+   "ground": "ice",
+   "deco": "art/a-kidneys"
+  },
+  "patients": {
+   "ground": "night"
   }
  }
 }

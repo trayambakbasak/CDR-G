@@ -10,7 +10,7 @@ export type Field = { is: "text" | "paras" | "list" | "pairs"; split?: boolean; 
 export type Schema = Record<string, Field>;
 type Val = { at: number; text: string };
 /** One item of a file: its fields, each with the line it stands on. */
-export class Item { vals = new Map<string, Val[] | Item[]>(); lines = new Map<string, number>(); /** Fields that seem to be there under a misspelt name, already spoken of. */ meant = new Set<string>(); constructor(public file: string, public at: number) {}
+export class Item { vals = new Map<string, Val[] | Item[]>(); lines = new Map<string, number>(); /** Fields that seem to be there under a misspelt name, already spoken of. */ meant = new Set<string>(); /** Its last line, and the last line of each field. */ last = 0; ends = new Map<string, number>(); constructor(public file: string, public at: number) {}
   line(f: string) { return this.lines.get(f) ?? this.at; }
   text(f: string) { return ((this.vals.get(f) ?? []) as Val[]).map(v => v.text).join(" ").trim(); }
   list(f: string) { return ((this.vals.get(f) ?? []) as Val[]).filter(v => v.text); }
@@ -35,7 +35,7 @@ const read = (file: string, text: string, schema: Schema, sheet: boolean): Item[
   const add = (f: Frame, line: number, t: string) => (f.item!.vals.get(f.open) as Val[]).push({ at: line, text: t });
   const set = (f: Frame, name: string, rest: string, line: number, col: number) => { const field = f.schema[name], t = rest.trim(); f.item!.vals.set(name, []); f.item!.lines.set(name, line); f.open = name; f.col = col; f.first ||= name; if (!t || /^[|>][+-]?$/.test(t)) return;
     if (field.is === "items") return bad(line, `"${name}" is a list. Put each entry on its own line under it, with a dash in front.`); if (field.is === "text" || field.is === "paras" || !field.split) return add(f, line, t); for (const x of t.replace(/^\[(.*)\]$/, "$1").split(/\s*,\s*/)) add(f, line, x); };
-  text.replace(/^\uFEFF/, "").split(/\r?\n/).forEach((raw, i) => { const line = i + 1, whole = raw.replace(/\t/g, "  ").replace(/\u00a0/g, " ").trimEnd(), body = whole.trim(), indent = whole.length - whole.trimStart().length;
+  const take = (raw: string, i: number) => { const line = i + 1, whole = raw.replace(/\t/g, "  ").replace(/\u00a0/g, " ").trimEnd(), body = whole.trim(), indent = whole.length - whole.trimStart().length;
     if (!body) { gap = true; return; } if (body.startsWith("#") || /^(---|\.\.\.)$/.test(body)) return; const was = gap; gap = false;
     const dash = body.match(/^(?:[-–—•]\s+|-(?=[\p{L}"'])|-$)/u)?.[0];
     if (dash !== undefined) { const rest = body.slice(dash.length), col = indent + dash.length, k = split(rest); while (frames.length > 1 && top().dash > indent) frames.pop(); let f = top(); const open = f.open ? f.schema[f.open] : null;
@@ -49,7 +49,8 @@ const read = (file: string, text: string, schema: Schema, sheet: boolean): Item[
     if (k && at && !k.rest.startsWith("//")) { while (top() !== at) frames.pop(); const name = known(at.schema, k.key)!; if (!at.item) start(at, line); else if (at.item.vals.has(name)) { if (at.into && at.first === name) start(at, line); else return bad(line, `"${name}" is there twice in this item (also on line ${at.item.line(name)}). Keep one. If a new item starts here, put a dash in front of its first line.`); } lost = false; return set(at, name, k.rest, line, indent); }
     if (k && /^(\s|$)/.test(k.rest) && k.key.split(/\s+/).length <= 3 && (indent <= f.col || !f.open)) { const near = nearest(plain(k.key), Object.keys(f.schema)); f.item?.meant.add(near); return bad(line, near ? `I don't know "${k.key}". Did you mean "${near}"?` : `I don't know "${k.key}". Here you can write: ${names(f.schema)}. If this line belongs to the text above it, join the two lines.`); }
     const open = f.open ? f.schema[f.open] : null; if (!open || !f.item || open.is === "items") { if (!lost) bad(line, `I can't tell what "${short(body)}" belongs to. Each line starts with one of these and a colon: ${names(f.schema)}.`); return; }
-    const vals = f.item.vals.get(f.open) as Val[]; if (!vals.length || (open.is === "paras" && was)) add(f, line, body); else vals[vals.length - 1].text += " " + body; });
+    const vals = f.item.vals.get(f.open) as Val[]; if (!vals.length || (open.is === "paras" && was)) add(f, line, body); else vals[vals.length - 1].text += " " + body; };
+  text.replace(/^\uFEFF/, "").split(/\r?\n/).forEach((raw, i) => { take(raw, i); if (raw.trim() && !raw.trim().startsWith("#")) for (const f of frames) if (f.item) { f.item.last = i + 1; if (f.open) f.item.ends.set(f.open, i + 1); } });
   // tidy the texts, then ask for what is missing
   const finish = (x: Item, s: Schema) => { for (const [name, field] of Object.entries(s)) { const v = x.vals.get(name); if (field.is === "items") (v as Item[] | undefined)?.forEach(y => finish(y, field.of)); else if (v) for (const y of v as Val[]) if (field.is !== "pairs" || /^(["']).*\1$/s.test(y.text) && !/^"[^"]*"\s*:/.test(y.text)) y.text = unquote(y.text); if (field.need && !x.meant.has(name) && !(v as any[] | undefined)?.some(y => y instanceof Item || y.text)) note(true, file, x.line(name), x.vals.size ? `This item has no "${name}". Add a line that starts with "${name}:".` : `This item is empty. Fill it in or delete it.`); } };
   const full = root.filter(x => sheet || x.vals.size > 0 && [...x.vals.values()].some(v => v.some((y: any) => y instanceof Item || y.text))); full.forEach(x => finish(x, schema)); return full; };
