@@ -1,0 +1,32 @@
+# Reads the citation numbers from the public Google Scholar profile twice a week. When they have changed, it saves them and publishes the site.
+name: Citations
+on:
+  schedule:
+    - cron: "23 3 * * 1,4" # Mondays and Thursdays, 08:53 in India
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: citations
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: "1.4.5"
+      - run: bun tools/cites.ts
+      - name: Save and publish, if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- content/citations.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Citations: new numbers from Google Scholar" -- content/citations.json
+          git pull --rebase
+          git push
+          # A push made by a workflow does not start another one, so publishing is started here
+          gh workflow run publish.yml --ref main

@@ -18,6 +18,7 @@ Open the file on GitHub, press the pencil, edit, and commit.
 | The group's email, everywhere on the site | `email` in `content/lab.json` |
 | Address, map, funding, courses, how to join | `content/lab.json` |
 | Credits under the pictures | `content/art.json` and `content/credits.json` |
+| Citation numbers | nothing, they update themselves (see below) |
 
 If a change does not appear, open the **Actions** tab: a red mark means the edited file has a mistake, usually a missing comma or quote.
 
@@ -35,6 +36,12 @@ Open `dist/index.html`. `bun tools/check.ts` reads every page like a visitor, on
 ## Light and dark
 
 The switch in the menu turns the site dark. Until a reader uses it, the site follows their device. `styles/atlas/style.css` gives every ground and ink a name; `styles/atlas/night.css` holds their night values and the two rules that keep the colours together. A picture printed in dark ink has a dark copy, `name-dark`, made by `bun tools/dark.ts`. Figures from papers stay as published, on white. After a change, run `bun tools/check.ts --dark` as well.
+
+## Citation numbers
+
+Every Monday and Thursday GitHub reads the numbers from the public Google Scholar profile (`tools/cites.ts`). If they have changed, it saves them in `content/citations.json` and publishes the site. To do it at once, open **Actions**, choose **Citations**, and press **Run workflow**.
+
+If the page cannot be read, or a number looks wrong, the last good numbers stay with their own month. A red mark on **Citations** means they are two months old: copy the numbers into `content/citations.json` by hand, or see what the run says.
 
 ## Figures from papers
 
