@@ -1,8 +1,9 @@
-# Reads the citation numbers from the public Google Scholar profile twice a week. When they have changed, it saves them and publishes the site.
+# Reads the citation numbers from the public Google Scholar profile every morning. When they have changed, it saves them and publishes the site.
+# Daily rather than twice a week because Google Scholar refuses a share of the calls from GitHub's machines (31 December 2026: HTTP 403), and a refused day then costs a day instead of half a week.
 name: Citations
 on:
   schedule:
-    - cron: "23 3 * * 1,4" # Mondays and Thursdays, 08:53 in India
+    - cron: "23 3 * * *" # every day, 08:53 in India
   workflow_dispatch:
 permissions:
   contents: write
