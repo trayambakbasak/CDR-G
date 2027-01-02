@@ -48,50 +48,32 @@
    ],
    "scans": [
     {
-     "pic": "fig/scan-across",
-     "name": "Seen across",
-     "note": "The view behind the rings and the recording above",
-     "alt": "Ultrasound scan of a mouse heart cut across: a dark round chamber inside its wall, with a millimetre ruler at the side",
-     "marks": [
-      [
-       "Front wall",
-       49.5,
-       22
-      ],
-      [
-       "Chamber",
-       49.5,
-       39
-      ],
-      [
-       "Back wall",
-       49.5,
-       57
-      ]
-     ]
+     "pic": "fig/m-hyp-control",
+     "name": "A healthy heart",
+     "note": "The wall closing in on the chamber, beat after beat",
+     "alt": "Ultrasound recording of a healthy mouse heart over two seconds: two pale wall lines closing and opening around a dark chamber, in an even wave, with a millimetre ruler at the side",
+     "marks": []
     },
     {
-     "pic": "fig/scan-along",
-     "name": "Seen lengthwise",
-     "note": "The chamber as a long oval, with the tip of the heart at the left",
-     "alt": "Ultrasound scan of a mouse heart cut lengthwise: a long dark chamber that closes at the tip of the heart on the left, with a millimetre ruler at the side",
-     "marks": [
-      [
-       "Front wall",
-       38,
-       23
-      ],
-      [
-       "Chamber",
-       36,
-       38.5
-      ],
-      [
-       "Back wall",
-       31,
-       52
-      ]
-     ]
+     "pic": "fig/m-hyp-treated",
+     "name": "A thickened heart",
+     "note": "Thicker walls, and a chamber with less room left in it",
+     "alt": "The same recording in a mouse heart with thickened walls: the pale wall lines are broader and the dark chamber between them is narrower",
+     "marks": []
+    },
+    {
+     "pic": "fig/m-mi-control",
+     "name": "Before a heart attack",
+     "note": "Both walls still travelling the full distance",
+     "alt": "Ultrasound recording of a mouse heart before a heart attack: both wall lines swing the full way in and out with every beat",
+     "marks": []
+    },
+    {
+     "pic": "fig/m-mi-treated",
+     "name": "Thirty days after one",
+     "note": "The far wall barely moving, where the muscle was lost",
+     "alt": "The same recording thirty days after a heart attack: the far wall line is almost flat, while the near one still moves",
+     "marks": []
     }
    ]
   },
